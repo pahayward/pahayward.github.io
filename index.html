@@ -2,552 +2,1231 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="theme-color" content="#ffffff">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Phil Hayward · Senior Full Stack Developer</title>
-<meta name="description" content="Phil Hayward: senior full stack developer. .NET, C#, Azure, React and TypeScript. Commerce, consumer games, clinical science and security.">
-<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Phil Hayward · Senior Full Stack Developer">
-<meta property="og:description" content="Senior full stack developer. .NET, C#, Azure, React and TypeScript. Commerce, consumer games, clinical science and security.">
-<meta property="og:url" content="https://pahayward.github.io/">
-<meta property="og:image" content="https://pahayward.github.io/img/og.png">
-<meta name="twitter:card" content="summary_large_image">
+<title>Phil Hayward — Portfolio</title>
+<meta name="description" content="Phil Hayward — Senior Full Stack Developer (.NET / C#, Azure, React / TypeScript). Find the bottleneck. Ship the fix.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--page:#fff;--tile:#f3f4f6;--ink:#16181d;--ink-2:#50545c;--muted:#666a73;--line:#d9dbe0;--accent:#0b66c3;--accent-ink:#fff;--on:#0b66c3;--gap:12px;--r:22px;--pad:clamp(28px,4.4vw,64px)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:68px;color-scheme:light}
-body{margin:0;background:var(--page);color:var(--ink);font:400 17px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%;height:auto}a{color:inherit}p{margin:0 0 1em}
-h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.022em;line-height:1.08;color:var(--ink);text-wrap:balance}
-h1{font-size:clamp(44px,7vw,96px);letter-spacing:-.035em;line-height:1.02}
-h2{font-size:clamp(34px,4.4vw,60px)}
-h3{font-size:clamp(26px,2.6vw,38px)}
-.rail{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.86);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid rgba(0,0,0,.07)}
-.rail-in{max-width:1680px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:52px}
-.brand{font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
-.rail ol{list-style:none;display:flex;gap:4px;margin:0;padding:0;overflow-x:auto;scrollbar-width:none}
-.rail ol::-webkit-scrollbar{display:none}
-.rail ol a{display:flex;align-items:baseline;gap:7px;min-height:44px;padding:13px 12px;text-decoration:none;color:var(--ink-2);font-size:13.5px;white-space:nowrap;border-radius:10px;transition:color .2s,background .2s}
-.rail small{font-size:12px;color:var(--muted)}.rail b{font-weight:500}
-.rail ol a:hover{background:var(--tile);color:var(--ink)}.rail ol a.on{color:var(--on)}.rail ol a.on b{font-weight:600}
-.page{max-width:1680px;margin:0 auto;padding:var(--gap)}
-.tiles{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap);margin-top:var(--gap);scroll-margin-top:64px}
-.tile{--t-ink:var(--ink);grid-column:span 12;min-width:0;background:var(--tile);border-radius:var(--r);padding:var(--pad);overflow:hidden}
-.wide{grid-column:span 12}.half{grid-column:span 6}.third{grid-column:span 4}.quarter{grid-column:span 3}
-.dark{--ink:#f5f6f8;--ink-2:#bcc0c8;--muted:#a3a7b0;--line:#33363d;--on:#6cc4ff;background:#0d0f13;color:var(--ink)}
-.dark .btn.solid{--accent:#f5f6f8;--accent-ink:#0d0f13}
-.center{text-align:center}.center .intro,.center .lede{margin-left:auto;margin-right:auto}
-.eyebrow{font-size:14px;font-weight:600;color:var(--on);margin-bottom:12px}
-.intro,.lede{font-size:clamp(18px,1.5vw,21px);line-height:1.45;color:var(--ink-2);max-width:40em}
-.copy>h2+.intro,.copy>h3+.intro,.center>h2+.intro,.center>h3+.intro,.tile>h3+.intro{margin-top:16px}
-.center>h2+.lede{margin-top:16px}
-.role{margin:14px 0 18px;font-size:15px;color:var(--muted)}.role b{color:var(--ink);font-weight:600}
-.hero{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:min(calc(100vh - 76px),820px)}
-.hero em{font-style:normal;color:#6cc4ff}.hero h1 span,.hero h1 em{display:block}
-.hero h1{margin-bottom:24px}.hero .lede{max-width:36em}
-.who{margin:26px 0 22px}.name{font-size:22px;font-weight:600}.sub{font-size:15px;color:var(--muted);margin-top:2px}
-.links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:999px;border:1px solid var(--line);font-size:15px;font-weight:500;text-decoration:none;color:var(--ink);transition:transform .15s,background .2s,border-color .2s}
-.btn:hover{transform:translateY(-1px);border-color:var(--ink)}.btn:active{transform:scale(.98)}
-.btn.solid{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.stat{text-align:center;padding:clamp(28px,3vw,44px) 22px}
-.stat strong{display:block;font-size:clamp(40px,4.6vw,68px);font-weight:600;letter-spacing:-.03em;line-height:1}
-.stat span{display:block;margin:12px auto 0;max-width:24ch;color:var(--ink-2);font-size:15.5px;line-height:1.4}
-.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,4.5vw,72px);align-items:start}
-.split.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.split.flip .media{order:-1}
-.split .media{position:sticky;top:76px}
-.stack{display:flex;flex-direction:column;gap:32px}.stack .media{margin-top:auto}
-figure{margin:0}.frame{display:block;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.07)}
-.dark .frame{box-shadow:0 0 0 1px rgba(255,255,255,.1);background:#15181e}
-.frame img{width:100%;transition:transform .35s}a.frame:hover img{transform:scale(1.015)}
-.frame:has(img[src*="pbpk"]){padding:12px}
-.frame:has(svg){padding:18px;background:#15181e}.frame svg{display:block;width:100%;height:auto}
-figcaption{margin-top:12px;font-size:13.5px;line-height:1.45;color:var(--muted)}figcaption b{color:var(--ink);font-weight:600}figcaption a,.credit a,small a{color:var(--on)}
-.facts{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--line)}
-.facts li{display:grid;grid-template-columns:minmax(96px,1fr) minmax(0,2.4fr);gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
-.facts strong{font-size:15.5px;font-weight:600;color:var(--ink)}.facts span{font-size:15.5px;line-height:1.45;color:var(--ink-2)}
-.review{display:flex;flex-direction:column;gap:clamp(32px,4vw,56px)}.review-lead{max-width:1180px;margin:0 auto;width:100%}.review-lead figcaption{text-align:center}
-.diagram figure{max-width:1400px;margin:0 auto}
-.changes-tile h3{margin-bottom:8px}.changes li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.changes strong{font-weight:500}
-.download{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px 40px}.download b{display:block;font-size:clamp(24px,2.4vw,34px);font-weight:600;letter-spacing:-.02em}.download span{display:block;margin-top:6px;color:var(--ink-2);max-width:38em}
-.pub q{display:block;font-size:clamp(22px,2vw,29px);line-height:1.22;font-weight:600;letter-spacing:-.015em;margin:4px 0 16px;quotes:none}
-.pub small{display:block;margin-top:16px;font-size:14px;line-height:1.5;color:var(--muted)}
-.tile.pub{display:flex;flex-direction:column;justify-content:center}
-.copy .pub{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
-.arch{display:grid;gap:8px;margin:0 0 8px;font-size:14px;text-align:center}.arch .row{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}
-.node{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 6px;font-weight:600}.mini{font-weight:500;color:var(--ink-2);font-size:13px}
-.bus{background:var(--ink);color:#fff;border-radius:10px;padding:11px;font-weight:600}.note{margin:0;font-size:13px;color:var(--muted)}.arch .note{padding:2px 0}
-.people ul{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 40px}
-.people li{color:var(--ink-2);font-size:15.5px;line-height:1.45}.people li strong{display:block;color:var(--ink);font-weight:600;margin-bottom:3px}
-.people .intro{margin:14px 0 0}
-.pic{padding:0;display:flex}.pic figure{display:flex;flex-direction:column-reverse;justify-content:space-between;width:100%}
-.pic figcaption{margin:0;padding:26px 26px 22px;text-align:center;font-size:15px}.pic .frame{border-radius:0;box-shadow:none}
-.credit{margin:18px 0 0;font-size:13.5px;color:var(--muted)}
-.card{display:flex;flex-direction:column;padding:0}
-.art{background:#fff;border-bottom:1px solid rgba(0,0,0,.06)}.art img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
-.body{display:flex;flex-direction:column;gap:12px;flex:1;padding:26px 28px 30px}.card h3{font-size:clamp(24px,2vw,30px)}.card p{margin:0;font-size:15.5px;line-height:1.48;color:var(--ink-2)}
-.card .note{font-size:13px;color:var(--muted)}
-.card.feature{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.card.feature .art{background:#0b0b0e;border-bottom:0;display:flex;align-items:center}.card.feature .art img{aspect-ratio:1416/940;object-fit:contain}.card.feature .body{justify-content:center}
-@media(max-width:734px){.card.feature{grid-template-columns:minmax(0,1fr)}}
-.fun{display:inline-block;vertical-align:middle;margin-left:6px;padding:4px 9px;border-radius:999px;background:#e3e6eb;color:var(--ink-2);font-size:11.5px;font-weight:500;letter-spacing:0}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}.tags span{padding:5px 11px;border-radius:999px;background:#fff;color:var(--ink-2);font-size:12.5px}
-.more{display:inline-flex;align-items:center;min-height:44px;margin:-6px 0 -12px;color:var(--accent);font-size:15px;font-weight:500;text-decoration:none;overflow-wrap:anywhere}.more:hover{text-decoration:underline}
-.cap h3{font-size:20px;letter-spacing:-.01em}.cap ul{list-style:none;margin:14px 0 0;padding:0}.cap li{padding:9px 0;border-top:1px solid var(--line);font-size:15.5px;color:var(--ink-2)}
-.contact{padding-block:clamp(64px,8vw,120px)}.contact .intro{margin-top:14px}.contact .links{margin-top:26px}
-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;padding:22px 12px 14px;font-size:13px;color:var(--muted)}
-@media(max-width:1068px){.third,.quarter{grid-column:span 6}.labs .third:last-child{grid-column:span 12}.split,.split.flip{grid-template-columns:minmax(0,1fr)}.split.flip .media{order:0}.split .media{position:static}.rail small{display:none}}
-@media(max-width:734px){:root{--r:18px}.half,.third,.quarter{grid-column:span 12}.quarter.stat{grid-column:span 6}.brand{display:none}.rail-in{padding:0 8px}.facts li,.changes li{grid-template-columns:minmax(0,1fr);gap:3px}.arch .row{grid-auto-flow:row}.links .btn,.download .btn{flex:1 1 100%}.stat{padding:24px 12px}.stat strong{font-size:34px}.stat span{font-size:14px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  :root{
+    --bg:#020406;
+    --fg:#d6eef2;
+    --dim:#5f7a86;
+    --faint:#15232a;
+    --panel:rgba(5,11,15,.62);
+    --accent:#5ff3ff;
+    --accent-rgb:95,243,255;
+    --violet:#a98bff;
+    --violet-rgb:169,139,255;
+    --mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
+    --sans:'Space Grotesk',system-ui,sans-serif;
+    --big:260px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;overflow:hidden}
+  body{background:var(--bg);color:var(--fg);font-family:var(--mono);-webkit-font-smoothing:antialiased}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  a{color:inherit}
+
+  /* ---------- background ---------- */
+  #bg{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
+  .vignette{position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:radial-gradient(ellipse at 40% 45%,transparent 30%,rgba(0,0,0,.8) 90%)}
+  .scanlines{position:fixed;inset:0;pointer-events:none;opacity:.3;mix-blend-mode:overlay;z-index:50;
+    background:repeating-linear-gradient(to bottom,rgba(255,255,255,.05) 0 1px,transparent 1px 3px)}
+
+  /* ---------- app shell ---------- */
+  .app{position:relative;z-index:1;height:100vh;display:grid;grid-template-rows:60px 1fr 30px}
+  .topbar{display:flex;align-items:center;gap:24px;padding:0 20px;border-bottom:1px solid var(--faint);
+    background:linear-gradient(180deg,rgba(4,10,14,.9),rgba(4,10,14,.5));backdrop-filter:blur(10px)}
+  .brand{display:flex;gap:10px;align-items:center;font-size:12px;letter-spacing:.16em;white-space:nowrap;cursor:pointer}
+  .brand b{color:#fff;font-weight:600}
+  .brand .ver{color:var(--dim);font-size:9.5px}
+  #nav{display:flex;gap:0;height:100%;align-items:stretch;flex:1;justify-content:center;min-width:0}
+  #nav button{position:relative;padding:0 14px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:3px;
+    font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);transition:color .25s;white-space:nowrap}
+  #nav button small{font-size:8.5px;letter-spacing:.16em;color:var(--dim);opacity:.8}
+  #nav button:hover{color:var(--fg)}
+  #nav button::after{content:'';position:absolute;left:14px;right:14px;bottom:-1px;height:2px;background:var(--accent);
+    box-shadow:0 0 12px var(--accent);transform:scaleX(0);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  #nav button[aria-current="true"]{color:#fff}
+  #nav button[aria-current="true"] small{color:var(--accent);opacity:1}
+  #nav button[aria-current="true"]::after{transform:scaleX(1)}
+  .sys{display:flex;gap:18px;font-size:10px;letter-spacing:.16em;color:var(--dim);white-space:nowrap}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);animation:blink 2.4s infinite;flex:none}
+  @keyframes blink{0%,60%,100%{opacity:1}70%{opacity:.2}}
+
+  .main{display:grid;grid-template-columns:minmax(400px,44%) 1fr;gap:14px;padding:14px;min-height:0}
+  .panel{position:relative;display:flex;flex-direction:column;min-height:0;border:1px solid var(--faint);
+    background:var(--panel);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .corner{position:absolute;width:12px;height:12px;border-color:rgba(var(--accent-rgb),.7);border-style:solid;pointer-events:none;z-index:4}
+  .corner.tl{top:-1px;left:-1px;border-width:1.5px 0 0 1.5px}
+  .corner.tr{top:-1px;right:-1px;border-width:1.5px 1.5px 0 0}
+  .corner.bl{bottom:-1px;left:-1px;border-width:0 0 1.5px 1.5px}
+  .corner.br{bottom:-1px;right:-1px;border-width:0 1.5px 1.5px 0}
+  .phead{display:flex;align-items:center;gap:14px;padding:11px 16px;border-bottom:1px solid var(--faint);
+    font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);flex:none}
+  .phead .ttl{color:var(--fg)}
+  .phead .path{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pill{display:inline-flex;align-items:center;gap:7px;padding:3px 9px;border:1px solid rgba(var(--accent-rgb),.35);color:var(--accent);border-radius:999px;white-space:nowrap}
+  .pill.idle{border-color:var(--faint);color:var(--dim)}
+  .pill.idle .dot{background:var(--dim);box-shadow:none}
+
+  /* ---------- console (left) ---------- */
+  #stage{position:relative;flex:1;min-height:0;overflow:hidden}
+  #links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .orbit{fill:none;stroke:rgba(var(--accent-rgb),.12);stroke-width:1;stroke-dasharray:2 6}
+  .orbit2{fill:none;stroke:rgba(var(--accent-rgb),.05);stroke-width:1}
+  .link{stroke:rgba(var(--accent-rgb),.22);stroke-width:1;stroke-dasharray:3 5;animation:flow 1.6s linear infinite;transition:stroke .3s}
+  .link.on{stroke:rgba(var(--accent-rgb),.9);stroke-width:1.5;stroke-dasharray:none}
+  .link.sel{stroke:rgba(var(--accent-rgb),.6)}
+  body.has-hover .link:not(.on){stroke:rgba(var(--accent-rgb),.07)}
+  @keyframes flow{to{stroke-dashoffset:-16}}
+  .pulse{fill:#fff;filter:drop-shadow(0 0 6px var(--accent));opacity:0}
+  .pulse.on{opacity:1}
+  .beam{stroke:var(--accent);stroke-width:1.5;filter:drop-shadow(0 0 4px var(--accent));opacity:0;transition:opacity .4s}
+  .beam.on{opacity:.9}
+  .port{fill:var(--bg);stroke:var(--accent);stroke-width:1.5;opacity:0;transition:opacity .4s}
+  .port.on{opacity:1}
+  .beam-pulse{fill:#fff;opacity:0}
+  .beam-pulse.on{opacity:1;filter:drop-shadow(0 0 5px var(--accent))}
+
+  #core{position:absolute;left:0;top:0;border-radius:50%;display:grid;place-items:center;cursor:pointer;will-change:transform,width,height}
+  #core .ring{position:absolute;inset:0;border-radius:50%;pointer-events:none}
+  #core .r1{border:1.5px solid rgba(var(--accent-rgb),.75);box-shadow:0 0 40px rgba(var(--accent-rgb),.15),inset 0 0 60px rgba(var(--accent-rgb),.08)}
+  #core .r2{inset:-14px;border:1px dashed rgba(var(--accent-rgb),.25);animation:spin 40s linear infinite}
+  #core .r3{inset:10px;border:1px solid transparent;border-top-color:rgba(var(--violet-rgb),.7);border-left-color:rgba(var(--violet-rgb),.2);animation:spin 6s linear infinite}
+  #core .r4{inset:-28px;border:1px solid transparent;border-bottom-color:rgba(var(--accent-rgb),.35);animation:spin 14s linear infinite reverse}
+  #core .fill{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 40%,rgba(var(--accent-rgb),.10),rgba(2,6,9,.94) 65%)}
+  #core:hover .r1{border-color:var(--accent)}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .core-inner{position:relative;text-align:center;padding:0 12%;pointer-events:none}
+  .core-kicker{font-size:9px;letter-spacing:.3em;color:var(--dim);margin-bottom:8px}
+  .core-title{font-family:var(--sans);font-weight:600;letter-spacing:.08em;font-size:clamp(18px,2.6vmin,32px);
+    background:linear-gradient(180deg,#fff,#9feaf3);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .core-sub{margin-top:8px;font-size:9px;letter-spacing:.18em;color:var(--accent);min-height:1.2em;text-transform:uppercase}
+
+  .node{position:absolute;left:0;top:0;width:0;height:0;will-change:transform;transition:opacity .35s;outline:none}
+  .disc{position:absolute;border-radius:50%;overflow:hidden;cursor:pointer;
+    border:1.5px solid rgba(var(--accent-rgb),.55);
+    background:radial-gradient(circle at 32% 28%,rgba(var(--accent-rgb),.10),rgba(3,8,12,.94) 70%);
+    transition:border-color .3s,box-shadow .4s,background .4s}
+  .disc:hover,.node:focus-visible .disc{border-color:var(--accent)}
+  body.has-hover .node:not(.active){opacity:.38}
+  body.has-hover .node.selected:not(.active){opacity:.75}
+  .node.selected .disc{border-color:var(--accent);
+    background:radial-gradient(circle at 50% 50%,rgba(var(--accent-rgb),.28),rgba(3,8,12,.94) 72%);
+    box-shadow:0 0 0 5px rgba(var(--accent-rgb),.10),0 0 28px rgba(var(--accent-rgb),.45)}
+  .node.selected .n-idle span{color:#fff}
+  .node.selected .n-label{opacity:0}
+
+  .n-idle{position:absolute;inset:0;display:grid;place-items:center;transition:opacity .2s}
+  .n-idle span{font-size:11px;letter-spacing:.12em;color:var(--accent)}
+  .node.active .n-idle{opacity:0}
+  .n-label{position:absolute;left:0;top:0;white-space:nowrap;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);
+    transition:opacity .25s,color .25s;pointer-events:none}
+  .node.active .n-label{opacity:0}
+  .n-open{position:absolute;left:50%;top:50%;width:calc(var(--big) * .72);transform:translate(-50%,-50%);
+    text-align:center;opacity:0;pointer-events:none;transition:opacity .2s}
+  .node.active .n-open{opacity:1;transition:opacity .35s .12s}
+  .n-tag{font-size:9.5px;letter-spacing:.24em;color:var(--accent);margin-bottom:8px}
+  .n-title{font-family:var(--sans);font-weight:600;font-size:19px;line-height:1.15;color:#fff;margin-bottom:9px}
+  .n-blurb{font-size:10.5px;line-height:1.55;color:#9db5be;margin-bottom:12px}
+  .n-cta{display:inline-flex;gap:8px;align-items:center;font-size:9.5px;letter-spacing:.22em;color:var(--bg);background:var(--accent);padding:6px 12px;border-radius:999px}
+  .compact .n-blurb{display:none}
+  .compact .n-title{font-size:14px}
+
+  /* hover FX variants */
+  body[data-fx="bloom"] .node.active .disc{border-color:var(--accent);
+    box-shadow:0 0 0 6px rgba(var(--accent-rgb),.06),0 0 70px rgba(var(--accent-rgb),.35),inset 0 0 50px rgba(var(--accent-rgb),.14)}
+  .ripple{position:absolute;left:50%;top:50%;width:100%;height:100%;border-radius:50%;transform:translate(-50%,-50%);
+    border:1px solid rgba(var(--violet-rgb),.7);opacity:0;pointer-events:none}
+  body[data-fx="elastic"] .node.active .disc{border-color:var(--violet);box-shadow:0 0 40px rgba(var(--violet-rgb),.25)}
+  body[data-fx="elastic"] .node.active .ripple{animation:ripple 1.6s ease-out infinite}
+  body[data-fx="elastic"] .node.active .ripple:nth-of-type(2){animation-delay:.5s}
+  body[data-fx="elastic"] .n-tag{color:var(--violet)}
+  body[data-fx="elastic"] .node.active .n-cta{background:var(--violet)}
+  @keyframes ripple{0%{opacity:.8;width:100%;height:100%}100%{opacity:0;width:150%;height:150%}}
+  .sweep{position:absolute;left:0;right:0;height:40%;top:-40%;pointer-events:none;opacity:0;
+    background:linear-gradient(to bottom,transparent,rgba(var(--accent-rgb),.22) 85%,rgba(var(--accent-rgb),.9) 100%)}
+  body[data-fx="scan"] .node.active .sweep{animation:sweep 1.8s cubic-bezier(.4,0,.2,1) infinite}
+  body[data-fx="scan"] .node.active .disc{border-color:var(--accent);
+    background:repeating-linear-gradient(to bottom,rgba(var(--accent-rgb),.05) 0 1px,transparent 1px 4px),
+               radial-gradient(circle at 50% 50%,rgba(var(--accent-rgb),.08),rgba(3,8,12,.96) 70%)}
+  @keyframes sweep{0%{top:-40%;opacity:1}70%{top:100%;opacity:1}100%{top:100%;opacity:0}}
+
+  .controls{display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:center;flex:none;
+    padding:10px 12px;border-top:1px solid var(--faint);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+  .grp{display:flex;gap:4px;align-items:center}
+  .grp > span:first-child{margin-right:4px}
+  .controls button{letter-spacing:inherit;color:var(--dim);border:1px solid transparent;padding:4px 9px;border-radius:999px;text-transform:uppercase;transition:all .2s}
+  .controls button:hover{color:var(--fg)}
+  .controls button[aria-pressed="true"]{color:var(--accent);border-color:rgba(var(--accent-rgb),.4);background:rgba(var(--accent-rgb),.06)}
+  .count{color:var(--fg);min-width:2ch;text-align:center}
+
+  /* ---------- data panel (right) ---------- */
+  .data .pbody{flex:1;min-height:0;overflow:auto;padding:30px 34px 34px;transition:opacity .16s,transform .16s}
+  .data .pbody.out{opacity:0;transform:translateX(12px)}
+  .data .pbody.in > *{animation:rise .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--d,0) * 55ms + 80ms)}
+  @keyframes rise{from{opacity:0;transform:translateY(8px);filter:blur(3px)}to{opacity:1;transform:none;filter:none}}
+  .wipe{position:absolute;top:0;bottom:0;left:0;width:2px;background:var(--accent);box-shadow:0 0 18px 2px rgba(var(--accent-rgb),.6);opacity:0;pointer-events:none;z-index:3}
+  .data.wiping .wipe{animation:wipe .6s cubic-bezier(.6,0,.2,1)}
+  @keyframes wipe{0%{left:0;opacity:1}100%{left:100%;opacity:0}}
+  .pbody::-webkit-scrollbar{width:6px}
+  .pbody::-webkit-scrollbar-thumb{background:var(--faint)}
+
+  .kicker{font-size:10px;letter-spacing:.26em;color:var(--accent);margin-bottom:12px;text-transform:uppercase}
+  .pbody h1{font-family:var(--sans);font-weight:600;font-size:clamp(30px,3.6vw,48px);line-height:1.02;color:#fff;margin-bottom:10px;letter-spacing:-.01em}
+  .role{font-size:11px;letter-spacing:.14em;color:var(--fg);text-transform:uppercase;margin-bottom:16px}
+  .role span{color:var(--dim)}
+  .tagline{font-family:var(--sans);font-size:clamp(20px,2.2vw,28px);color:var(--accent);margin-bottom:14px;line-height:1.2}
+  .lead{font-size:13px;line-height:1.75;color:#9db5be;max-width:62ch;margin-bottom:24px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin-bottom:26px}
+  .stat{border:1px solid var(--faint);padding:12px 14px;background:rgba(0,0,0,.25);position:relative;overflow:hidden}
+  .stat::after{content:'';position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);box-shadow:0 0 8px var(--accent);transition:width 1s cubic-bezier(.2,.7,.2,1) .35s}
+  .pbody.in .stat::after{width:100%}
+  .stat .k{font-size:9px;letter-spacing:.18em;color:var(--dim);text-transform:uppercase;line-height:1.4}
+  .stat .v{font-family:var(--sans);font-size:24px;color:#fff;margin-top:4px;line-height:1.1}
+  .subh{display:flex;justify-content:space-between;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+  .subh b{color:var(--fg);font-weight:400}
+
+  .quote{position:relative;border-left:2px solid var(--violet);background:linear-gradient(90deg,rgba(var(--violet-rgb),.08),transparent);
+    padding:14px 18px;margin:0 0 24px;font-family:var(--sans);font-size:16px;line-height:1.5;color:#e6e0ff;max-width:62ch}
+  .quote cite{display:block;margin-top:8px;font-family:var(--mono);font-style:normal;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+  .avail{display:inline-flex;align-items:center;gap:7px;padding:4px 10px;border:1px solid rgba(125,255,176,.45);color:#7dffb0;border-radius:999px;font-size:9.5px;letter-spacing:.18em}
+  .avail .dot{background:#7dffb0;box-shadow:0 0 10px #7dffb0}
+  .actions{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+  .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:10.5px;letter-spacing:.2em;color:var(--bg);
+    background:var(--accent);padding:10px 16px;transition:box-shadow .25s,transform .25s;white-space:nowrap;text-transform:uppercase}
+  .btn:hover{box-shadow:0 0 30px rgba(var(--accent-rgb),.5);transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:var(--fg);border:1px solid rgba(var(--accent-rgb),.3)}
+  .btn.ghost:hover{border-color:var(--accent);color:var(--accent);box-shadow:none}
+
+  .mlist{list-style:none;border-top:1px solid var(--faint)}
+  .mrow{display:grid;grid-template-columns:52px 1fr auto 24px;gap:12px;align-items:center;padding:13px 6px;border-bottom:1px solid var(--faint);
+    cursor:pointer;position:relative;transition:background .25s,padding .25s}
+  .mrow::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--accent);transform:scaleY(0);transition:transform .25s}
+  .mrow .c{font-size:10px;color:var(--dim);letter-spacing:.14em}
+  .mrow .n{font-family:var(--sans);font-size:16px;color:var(--fg)}
+  .mrow .n small{display:block;font-family:var(--mono);font-size:10.5px;color:var(--dim);margin-top:3px;letter-spacing:0;line-height:1.5}
+  .mrow .l{font-size:9.5px;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;text-align:right}
+  .mrow .a{color:var(--dim);transition:transform .25s,color .25s}
+  .mrow.hot{background:rgba(var(--accent-rgb),.05);padding-left:14px}
+  .mrow.hot::before{transform:scaleY(1)}
+  .mrow.hot .n{color:#fff}
+  .mrow.hot .a{color:var(--accent);transform:translateX(4px)}
+
+  .shot{position:relative;margin-bottom:26px;border:1px solid var(--faint);background:#000;overflow:hidden}
+  .shot img{display:block;width:100%;max-height:340px;object-fit:cover;object-position:top;opacity:.92;transition:opacity .3s,transform .6s}
+  .shot:hover img{opacity:1;transform:scale(1.015)}
+  .shot figcaption{display:flex;justify-content:space-between;gap:12px;padding:8px 12px;font-size:9.5px;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;border-top:1px solid var(--faint)}
+  .shot figcaption a{color:var(--accent);text-decoration:none}
+  .shot.missing{display:none}
+  .shot::after{content:'';position:absolute;inset:0;pointer-events:none;
+    background:repeating-linear-gradient(to bottom,rgba(0,0,0,.18) 0 1px,transparent 1px 3px)}
+
+  .term{font-size:12px;line-height:1.8;color:#b9d6dc;background:rgba(0,0,0,.45);border:1px solid var(--faint);
+    padding:12px 14px;min-height:120px;margin-bottom:24px;white-space:pre-wrap}
+  .term .tl{padding-left:2ch;text-indent:-2ch}
+  .term .tl::before{content:'> ';color:var(--accent)}
+  .cur{display:inline-block;width:7px;height:13px;background:var(--accent);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:26px}
+  .tags span{font-size:10px;letter-spacing:.08em;padding:4px 9px;border:1px solid var(--faint);color:#9db5be;background:rgba(var(--accent-rgb),.03)}
+  .sig{display:block;width:100%;height:80px;border:1px solid var(--faint);background:rgba(0,0,0,.3);margin-bottom:26px}
+  .dnav{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center;padding-top:18px;border-top:1px solid var(--faint)}
+  .dnav button{text-align:left;font-size:10px;letter-spacing:.16em;color:var(--dim);text-transform:uppercase;transition:color .2s}
+  .dnav button:last-child{text-align:right}
+  .dnav button span{display:block;font-family:var(--sans);font-size:14px;letter-spacing:0;text-transform:none;color:var(--fg);margin-top:4px}
+  .dnav button:hover{color:var(--accent)}
+
+  .statusbar{display:flex;align-items:center;gap:22px;padding:0 20px;border-top:1px solid var(--faint);font-size:9.5px;letter-spacing:.14em;
+    color:var(--dim);text-transform:uppercase;background:rgba(4,10,14,.7);white-space:nowrap;overflow:hidden}
+  .statusbar #route{color:var(--accent);text-transform:none;letter-spacing:.06em}
+  .statusbar .sp{flex:1}
+  kbd{font-family:var(--mono);border:1px solid var(--faint);padding:1px 5px;color:var(--fg)}
+
+  @media (max-width:1180px){ #nav button small{display:none} #nav button{padding:0 10px} .sys .hide-md{display:none} }
+  @media (max-width:900px){
+    html,body{overflow:auto;height:auto}
+    .app{height:auto;min-height:100vh;grid-template-rows:auto auto 30px}
+    .topbar{flex-wrap:wrap;gap:0 16px;padding:12px 14px 0}
+    #nav{order:3;flex-basis:100%;height:42px;overflow-x:auto;justify-content:flex-start}
+    .sys .hide-sm,.statusbar .hide-sm{display:none}
+    .main{grid-template-columns:1fr;padding:10px}
+    .console{height:min(78vh,620px)}
+    .data .pbody{padding:22px 18px}
+    .stat .v{font-size:19px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    #core .ring,.link{animation:none!important}
+  }
 </style>
 </head>
-<body>
-<nav class="rail" aria-label="Career timeline"><div class="rail-in"><a class="brand" href="#top">Phil Hayward</a><ol>
-    <li><a href="#commerce"><small>2024 – 2026</small><b>Brand ’n Deliver</b></a></li>
-    <li><a href="#games"><small>2021 – 2024</small><b>Lockwood</b></a></li>
-    <li><a href="#pharma"><small>2008 – 2021</small><b>Certara · Simcyp</b></a></li>
-    <li><a href="#security"><small>EARLIER</small><b>Synectics</b></a></li>
-    <li><a href="#labs"><small>ALWAYS</small><b>Labs</b></a></li>
-  </ol></div></nav>
-<div class="page">
-<header class="tile dark hero" id="top"><div class="eyebrow">Portfolio · Senior Full Stack Developer</div>
-<h1><span>Find the bottleneck.</span> <em>Ship the fix.</em></h1>
-<p class="lede">An AI-era commerce platform, up to a million players a month, clinical science and city-scale surveillance. Four industries, one habit: get close to the people using the software, then make it better.</p><div class="who"><div class="name">Phil Hayward</div>
-<div class="sub">Doncaster, UK · .NET / C# · Azure · React / TypeScript</div></div><div class="links">
-        <a class="btn solid" href="#contact">Get in touch</a>
-        <a class="btn" href="#bnd-review">Latest work</a>
-        <a class="btn" href="https://github.com/pahayward">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/pahayward">LinkedIn</a>
-        <a class="btn" href="https://edgy-sled-confusion.ngrok-free.dev/">Get my CV</a>
-      </div></header>
-<main>
-<section class="tiles" id="thread"><div class="tile wide center"><div class="eyebrow">The thread</div>
-<h2>Different industries. The same job: make critical systems dependable, and empower the people using them.</h2></div><div class="tile quarter stat"><strong>13 yrs</strong><span>building clinical-trial simulation and biopharmaceutics data systems</span></div><div class="tile quarter stat"><strong>1M</strong><span>peak monthly active users on the consumer game I helped lead</span></div><div class="tile quarter stat"><strong>500</strong><span>cameras in one Manchester city-centre deployment</span></div><div class="tile quarter stat"><strong>1</strong><span>peer-reviewed publication on anonymised clinical data sharing</span></div></section>
-<section class="tiles" id="commerce"><article class="tile wide dark review" id="bnd-review"><figure class="diagram review-lead">
-        <div class="frame"><img src="img/artwork-editor.jpg" width="1500" height="738" alt="The artwork editor showing an approved power bank advert, with tools down the left, logo areas marked on the artwork, and layers and properties panels on the right" style="height:auto"></div>
-        <figcaption><b>Artwork editor</b> · a designer marks each logo area once, then code places every customer&rsquo;s logo.</figcaption>
-      </figure><div class="center"><div class="eyebrow">Chapter 01 · Commerce · Latest work</div>
-<h2>One advert, tailored to every customer</h2>
-<p class="role"><b>Senior Full Stack &amp; AI Developer</b> · Brand ’n Deliver, Sheffield · Dec 2024 – Oct 2026</p>
-<p class="intro">Personalised email adverts on .NET and Azure. AI makes the artwork, a designer approves it, and code places each customer&rsquo;s logo. The AI never touches the logo, so brand marks stay exact.</p></div></article>
-<div class="tile quarter stat"><strong>16,000</strong><span>emails in one campaign, a typical size</span></div>
-<div class="tile quarter stat"><strong>12</strong><span>colours of one advert, from a single approved design</span></div>
-<div class="tile quarter stat"><strong>7</strong><span>logo areas on one advert, filled by code for each customer</span></div>
-<div class="tile quarter stat"><strong>20 min</strong><span>to release, down from about 4 hours of manual steps</span></div>
-<article class="tile wide diagram"><figure class="diagram">
-        <a class="frame" href="img/bnd-arch-design.png"><img src="img/bnd-arch-design.png" alt="Design-time architecture: a designer writes a prompt in the AI advert wizard, the studio service calls Gemini 2.5 through OpenRouter, the designer approves each draft and marks the logo areas in the artwork editor, and the studio product is stored in Azure SQL and Blob Storage" loading="lazy"></a>
-        <figcaption><b>Design time</b> · a person approves every draft, then marks where the logo goes. Select the diagram to enlarge it.</figcaption>
-      </figure></article>
-<article class="tile wide diagram"><figure class="diagram">
-        <a class="frame" href="img/bnd-arch-runtime.png"><img src="img/bnd-arch-runtime.png" alt="Run-time architecture: a marketer launches a campaign in the admin UI, a Service Bus queue holds one message per email, Azure Container Apps jobs scaled by KEDA place the logo and build the email, Mailjet sends it, and events return to the CRM by webhook" loading="lazy"></a>
-        <figcaption><b>Run time</b> · one queue message per email, container jobs scaled on queue length, and delivery events back into the CRM.</figcaption>
-      </figure></article>
-<article class="tile wide changes-tile"><h3>What was there, and what I changed</h3><ul class="facts changes">
-        <li><span>Six-hour imports and multi-day campaigns on Azure Functions</span><strong>Containers that run each job to completion</strong></li>
-        <li><span>A web app tightly coupled to the work it started</span><strong>Service Bus queues between components</strong></li>
-        <li><span>Almost no feedback on long-running jobs</span><strong>SignalR progress and health panels</strong></li>
-        <li><span>A logo finder that installed its dependencies at every start</span><strong>RoboLogo container with everything in the image</strong></li>
-        <li><span>Services released by hand across resource groups</span><strong>Bicep deployment, 4 hours down to 20 minutes</strong></li>
-        <li><span>An email system with no AI adverts or detailed artwork editor</span><strong>AI advert wizard, artwork editor and AI Market agent</strong></li>
-      </ul></article>
-<article class="tile wide dark download"><div>
-          <b>Read the full review</b>
-          <span>19 slides with speaker notes: decisions, scale and cost, security, results and what I&rsquo;d do next.</span>
+<body data-fx="bloom">
+<canvas id="bg"></canvas>
+<div class="vignette"></div>
+
+<div class="app">
+  <header class="topbar">
+    <div class="brand" id="brand" role="link" tabindex="0"><span class="dot"></span><span><b>PHIL HAYWARD</b></span><span class="ver">SR FULL STACK</span></div>
+    <nav id="nav" aria-label="Chapters"></nav>
+    <div class="sys"><span class="hide-sm hide-md" id="coords">X 0000 · Y 0000</span><a class="avail" href="#/profile/contact" id="availBtn"><span class="dot"></span>AVAILABLE NOW</a><span id="clock">00:00:00</span></div>
+  </header>
+
+  <main class="main">
+    <section class="panel console" aria-label="Orbit navigator">
+      <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+      <div class="phead"><span class="ttl">ORBIT.NAV</span><span class="path" id="consolePath">// PROFILE</span><span class="pill"><span class="dot"></span>LIVE</span></div>
+      <div id="stage">
+        <svg id="links"></svg>
+        <div id="core" role="button" tabindex="0" aria-label="Chapter overview">
+          <div class="ring r4"></div><div class="ring r2"></div>
+          <div class="fill"></div>
+          <div class="ring r1"></div><div class="ring r3"></div>
+          <div class="core-inner">
+            <div class="core-kicker" id="coreKicker">// PORTFOLIO</div>
+            <div class="core-title" id="coreTitle">PROFILE</div>
+            <div class="core-sub" id="coreSub"></div>
+          </div>
         </div>
-<a class="btn solid" href="downloads/phil-hayward-bnd-architecture-review.pptx" download>Download PowerPoint · 1.6 MB</a></article>
-<article class="tile wide split "><div class="copy"><div class="eyebrow">Chapter 01 · Continued</div>
-<h3>Rebuilding the engine mid-flight</h3>
-<p class="intro">A highly autonomous role: I led the architecture and connected it to the suppliers and business clients around it, while the shop kept trading. Claude Code sped up the UI work; the architecture stayed human-led.</p>
-<ul class="facts">
-          <li><strong>.NET 10</strong><span>Moved Azure Functions into Docker containers: controlled startup, dependencies pre-installed, batch work as container jobs, scale-out.</span></li>
-          <li><strong>~90%</strong><span>Faster deployment (about 4 hours of manual steps to about 20 minutes) with Bicep IaC and a PowerShell orchestrator.</span></li>
-          <li><strong>Collage editor</strong><span>WYSIWYG visual editor with a custom mesh-warp engine. Its output reaches 16,000 people a week in marketing email.</span></li>
-          <li><strong>AI</strong><span>Gemini 2.5 advert templates in the render pipeline, via OpenRouter.</span></li>
-        </ul></div><div class="media">
-        <figure>
-          <div class="frame"><img src="img/brandndeliver.jpg" alt="Brand 'n Deliver product page with live logo visualisation" loading="lazy"></div>
-          <figcaption><b>brandndeliver.co.uk</b> · product page with live logo visualisation and pricing.</figcaption>
-        </figure>
-      </div></article>
-<article class="tile half stack"><div class="copy"><div class="eyebrow">Chapter 01 · Continued</div>
-<h3>A visual editor for marketing</h3>
-<p class="intro">The sales team and lead designer wanted to build branded collages without a developer. I designed the data schema and built a drag-and-drop WYSIWYG editor with a custom mesh-warp engine, in React, TypeScript and Fabric.js on a .NET back end.</p>
-<p class="intro">It works as an editor for people and as an API for the email render pipeline, so the same layouts that marketing design are what customers receive.</p></div><div class="media">
-        <figure>
-          <div class="frame"><img src="img/collage-editor.jpg" alt="Collage editor with product layout and template settings" loading="lazy"></div>
-          <figcaption><b>Collage editor</b> · drag-and-drop product layouts with distributor branding and colour themes.</figcaption>
-        </figure>
-      </div></article>
-<article class="tile half stack"><div class="copy"><div class="eyebrow">Chapter 01 · Continued</div>
-<h3>Artwork, Photoshop-style</h3>
-<p class="intro">Each product needs its customer’s logo placed convincingly. I built an artwork editor that lets a designer define artwork areas on any product image, with clip paths and perspective warp, and preview the result live.</p>
-<p class="intro">Layers, snapping, rulers and an opacity preview make it feel like a design tool, running in the browser. Built with TypeScript and C#, with Claude Code alongside.</p></div><div class="media">
-        <figure>
-          <div class="frame"><img src="img/artwork-editor-detail.jpg" alt="Close-up of the artwork editor: a perspective warp outlined on a power bank in a jeans pocket, beside the layers panel listing artwork areas and their warps" loading="lazy"></div>
-          <figcaption><b>Up close</b> · a perspective warp fitted to the product, with the artwork areas listed in Layers.</figcaption>
-        </figure>
-      </div></article>
-<article class="tile wide split flip"><div class="copy"><div class="eyebrow">Chapter 01 · Continued</div>
-<h3>AI adverts, generated and checked</h3>
-<p class="intro">I built the AI advert wizard to take an approved design and generate every colour variant with Gemini through OpenRouter, using a pixel-faithful prompt so layout and wording stay identical.</p>
-<p class="intro">The combined prompt is shown exactly as it will be sent, and results can be reviewed and discarded before anything is published. Built with TypeScript and C#, with Claude Code alongside.</p></div><div class="media">
-        <figure>
-          <div class="frame"><img src="img/ai-adverts.jpg" alt="AI advert wizard with prompts, source image, colour choices and results" loading="lazy"></div>
-          <figcaption><b>AI advert wizard</b> · colour variants generated from one approved design.</figcaption>
-        </figure>
-      </div></article>
-<article class="tile wide split "><div class="copy"><div class="eyebrow">Chapter 01 · Continued</div>
-<h3>One platform, two brands</h3>
-<p class="intro">Both storefronts ran on the platform I worked on. Under the hood:</p>
-<div class="arch" role="img" aria-label="Architecture: two storefronts call REST APIs, which feed Azure Service Bus, which drives the Visualiser, Embroidery and Housekeeper services, with results pushed back by SignalR.">
-          <div class="row"><div class="node">Brand ’n Deliver</div><div class="node">Ideasbynet</div></div>
-          <div class="note">↓ REST APIs · shared standards across a 470+ file codebase</div>
-          <div class="bus">Azure Service Bus</div>
-          <div class="row"><div class="node">Visualiser</div><div class="node">Embroidery</div><div class="node">Housekeeper</div></div>
-          <div class="note">↑ SignalR pushes results straight back to the browser</div>
-          <div class="row"><div class="node mini">Container Apps</div><div class="node mini">Key Vault</div><div class="node mini">SQL</div><div class="node mini">App Insights</div></div>
+      </div>
+      <div class="controls" role="toolbar" aria-label="Transition controls">
+        <div class="grp"><span>FX</span>
+          <button data-fx="bloom" aria-pressed="true">Bloom</button>
+          <button data-fx="elastic" aria-pressed="false">Elastic</button>
+          <button data-fx="scan" aria-pressed="false">Scan</button>
         </div>
-<ul class="facts">
-          <li><strong>Secured</strong><span>Led the secrets remediation and added Defender scanning on blob storage.</span></li>
-          <li><strong>Integrated</strong><span>Led the supplier integrations for two primary supplier APIs.</span></li>
-        </ul></div><div class="media">
-        <figure>
-          <div class="frame"><img src="img/ideasbynet.jpg" alt="Ideasbynet storefront" loading="lazy"></div>
-          <figcaption><b>ideasbynet.com</b> · sister brand, same platform underneath.</figcaption>
-        </figure>
-      </div></article>
-<article class="tile wide people"><div class="eyebrow">People &amp; collaboration</div>
-<h3>Who I worked with, and how I helped</h3>
-<ul>
-        <li><strong>The lead designer</strong>We shaped the advert-copy editor together: a Photoshop-style, usable editing experience for people who are not designers.</li>
-        <li><strong>A junior developer</strong>Walked them through Visual Studio&rsquo;s automatic XML class generation for the supplier-import data layer, and we worked through Azure architecture together: why SignalR, Service Bus and Docker.</li>
-        <li><strong>Sales staff</strong>Gathered requirements with them for the CRM system and email outreach, so the tooling fitted how they actually sell.</li>
-      </ul></article></section>
-<section class="tiles" id="games"><article class="tile wide split dark"><div class="copy"><div class="eyebrow">Chapter 02 · Consumer scale</div>
-<h2>Up to a million players a month</h2>
-<p class="role"><b>Lead Networking Software Engineer</b> · Lockwood Publishing · Avakin Life · 2021 – 2024</p>
-<p class="intro">A different kind of pressure: a free-to-play global game where every minute of downtime and every compliance gap costs revenue. Unity clients over TLS to Golang services on AWS, from 500,000 monthly players up to a million at peak.</p>
-<ul class="facts">
-        <li><strong>Consent</strong><span>Sole engineer on worldwide GDPR, CCPA and LGPD consent management. Chose Usercentrics from about 20 vendors on compatibility, finance and legal compliance, and integrated it into the Android Unity client, working across Legal, Marketing, Tech and Finance under revenue-critical deadlines.</span></li>
-        <li><strong>Security</strong><span>Diffie-Hellman key exchange and cryptographic difficulty in login; replaced an unmaintainable client network stack. Together with the security and analytics teams, this helped ban tens of thousands of bots and bad actors.</span></li>
-        <li><strong>Networking</strong><span>Smooth asset downloads over laggy mobile connections; TLS diagnostics; render-pipeline timing in C++ on the Android NDK.</span></li>
-        <li><strong>Test farm</strong><span>Revived an inherited 30-device Android farm and added CPU and thermal telemetry with a React dashboard.</span></li>
-      </ul></div><div class="media">
-      <figure>
-        <div class="frame"><img src="img/avakin-dancefloor.jpg" alt="Avakin Life avatars with rainbow wings gathered on a glowing dance floor in a public plaza" loading="lazy"></div>
-        <figcaption><b>Avakin Life</b> · a 3D social world with up to 1M monthly active users.</figcaption>
-      </figure>
-    </div></article>
-<article class="tile wide center"><div class="eyebrow">Chapter 02 · The game</div>
-<h3>Inside Avakin Life</h3>
-<p class="intro">Avakin Life is a 3D social world, first released in December 2013. Players design an avatar, build a wardrobe, furnish a home and meet friends in shared spaces such as malls, beaches, rooftops and theme parks. Socialising is the game: chat rooms, parties and hangouts, with new styles arriving every week.</p><p class="credit">Screenshots from the 2025 PC Early Access version, after my time on the game. Source: <a href="https://www.gaming.net/reviews/avakin-life-review/">gaming.net</a>.</p></article>
-<article class="tile third pic"><figure><div class="frame"><img src="img/avakin-style.jpg" alt="An avatar with rainbow wings previewing an animation set in the in-game store" loading="lazy"></div><figcaption><b>Style</b> · outfits, animations and looks to collect.</figcaption></figure></article>
-<article class="tile third pic"><figure><div class="frame"><img src="img/avakin-plaza.jpg" alt="An avatar exploring a warmly lit courtyard with fire bowls and stone columns" loading="lazy"></div><figcaption><b>Explore</b> · public spaces to visit and hang out in.</figcaption></figure></article>
-<article class="tile third pic"><figure><div class="frame"><img src="img/avakin-waterfall.jpg" alt="An avatar swimming in a turquoise pool beneath a waterfall" loading="lazy"></div><figcaption><b>Relax</b> · scenes built for spending time with friends.</figcaption></figure></article>
-<article class="tile wide people"><div class="eyebrow">People &amp; collaboration</div>
-<h3>Who I worked with, and how I helped</h3>
-<ul>
-        <li><strong>A junior developer</strong>Led them through demanding cryptographic security requirements, and coached them on communicating and working with colleagues across the company.</li>
-        <li><strong>Marketing &amp; Legal</strong>Translated the technical requirements and obligations of working with a third-party consent-management provider, a decision with direct revenue consequences.</li>
-        <li><strong>Client services</strong>Helped the team with networking problems as seen from the client side.</li>
-        <li><strong>Security &amp; data analytics</strong>Helped them examine and understand patterns of API use by bad actors.</li>
-        <li><strong>The backend team</strong>Reviewed cryptographic cipher use for AWS and added logging of cipher use to help identify bad actors. Also identified architectural weaknesses in the login system that allowed multiple logins from botnets.</li>
-      </ul></article></section>
-<section class="tiles" id="pharma"><article class="tile wide split dark"><div class="copy"><div class="eyebrow">Chapter 03 · Pharma &amp; clinical science</div>
-<h2>Virtual patients, real decisions</h2>
-<p class="role"><b>Senior Software Engineer</b> · Certara (Simcyp), Sheffield · 2008 – 2021</p>
-<p class="intro">Thirteen years on the Simcyp Simulator, the PBPK platform drug developers and regulators use to predict how medicines behave in the body. I worked alongside the scientists: understanding the specification, prototyping, then shipping.</p>
-<ul class="facts">
-          <li><strong>Comparison tool</strong><span>Weeks of manual checking of 350 MB, 40-sheet Excel results became a daily, automated statistical comparison in the gated build.</span></li>
-          <li><strong>10x</strong><span>Near-linear scale-out of large virtual-population simulations across Azure VMs.</span></li>
-          <li><strong>QA from 0 to 5</strong><span>Founded the QA team, hired two, and developed my two direct reports into line managers.</span></li>
-          <li><strong>ADC modelling</strong><span>Reporting and input screens for antibody-drug conjugates, and helped implement parts of the core ODE processing. My most memorable project.</span></li>
-          <li><strong>Pharmacokinetics</strong><span>Developed and maintained the PBPK model for drug disposition and exposure prediction.</span></li>
-          <li><strong>Training & Support</strong><span>Provided training and ongoing support for users of the Simcyp Simulator.</span></li>
-        </ul></div><div class="media">
-        <figure>
-          <div class="frame"><img src="img/simcyp.jpg" alt="Simcyp Simulator substrate distribution screen" loading="lazy"></div>
-          <figcaption><b>Simcyp Simulator</b> · substrate distribution parameters for a minimal PBPK model.</figcaption>
-        </figure>
-      </div></article>
-<article class="tile wide split flip"><div class="copy"><div class="eyebrow">Chapter 03 · Continued</div>
-<h3>Sharing data rivals can trust</h3>
-<p class="intro">For the EU IMI-funded OrBiTo project, thirteen pharmaceutical partners needed to pool biopharmaceutics data without exposing it. I built the first version of the anonymised data-sharing and curation system.</p>
-<ul class="facts">
-          <li><strong>On site</strong><span>Requirements gathering in Sweden: data capture, blinding and privacy rules with the partners.</span></li>
-          <li><strong>Prototype first</strong><span>Excel prototypes and user interviews turned vague needs into a clear spec before production code.</span></li>
-        </ul>
-<div class="pub">
-          <div class="eyebrow">Published</div>
-          <q>Oral Biopharmaceutics Absorption data management system for anonymised data sharing and curation: First application with OrBiTo IMI project.</q>
-          <small>Comput Methods Programs Biomed. 2017;140:1–10 · PMID 28254086</small>
-        </div></div><div class="media">
-        <figure>
-          <div class="frame"><img src="img/certara.jpg" alt="Certara website" loading="lazy"></div>
-          <figcaption><b>Certara</b> · model-informed drug development, from discovery to market access.</figcaption>
-        </figure>
-      </div></article>
-<article class="tile wide split dark"><div class="copy"><div class="eyebrow">Chapter 03 · Continued</div>
-<h3>Precision medicine for cancer, modelled</h3>
-<p class="intro">Antibody-drug conjugates pair a tumour-seeking antibody with a potent cytotoxic payload, so the drug is delivered to the cancer cell rather than the whole body. Predicting how they behave in a population is a modelling problem as much as a biological one.</p>
-<p class="intro">I worked with a world-leading scientist on the simulation and reporting for ADC modelling in Simcyp. I built all of the ADC reporting and some of the input screens, and helped implement parts of the core ODE processing, so scientists could model these therapies and see the results.</p>
-<ul class="facts">
-          <li><strong>Reporting</strong><span>All of the ADC reporting, so scientists could interrogate and compare their simulations.</span></li>
-          <li><strong>Input screens</strong><span>WPF screens for entering ADC parameters.</span></li>
-          <li><strong>Core engine</strong><span>Helped implement parts of the ODE processing in C++.</span></li>
-        </ul></div><div class="media">
-        <figure>
-          <div class="frame"><svg viewBox="0 0 600 340" role="img" aria-labelledby="adct adcd" style="width:100%;height:auto;display:block">
-  <title id="adct">How an antibody-drug conjugate works</title>
-  <desc id="adcd">An antibody-drug conjugate binds an antigen on a tumour cell, is taken inside the cell, and releases its cytotoxic payload.</desc>
-  <style>
-    .t{font:500 12px Inter,system-ui,sans-serif;fill:#a7b8d0;letter-spacing:.04em}
-    .n{font:700 14px Inter,system-ui,sans-serif;fill:#34d399}
-    .ab{stroke:#dde8f8;stroke-width:3.5;fill:none;stroke-linecap:round}
-    .lk{stroke:#6f819d;stroke-width:2;fill:none}
-    .pl{fill:#22d3ee}
-    .cell{fill:#0c1628;stroke:#3b82f6;stroke-width:2}
-    .arr{stroke:#6f819d;stroke-width:1.5;fill:none;marker-end:url(#h)}
-  </style>
-  <defs><marker id="h" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#6f819d"/></marker></defs>
-  <!-- legend ADC -->
-  <g transform="translate(46,40)">
-    <path class="ab" d="M0 0 L22 24 M44 0 L22 24 M22 24 L22 52"/>
-    <path class="lk" d="M22 52 L22 72"/><circle class="pl" cx="22" cy="82" r="10"/>
-  </g>
-  <text class="t" x="100" y="62">antibody</text>
-  <text class="t" x="100" y="112">linker</text>
-  <text class="t" x="100" y="128">+ payload</text>
-  <!-- key -->
-  <text class="t" x="20" y="214"><tspan class="n">1</tspan> binds antigen</text>
-  <text class="t" x="20" y="238"><tspan class="n">2</tspan> internalised</text>
-  <text class="t" x="20" y="262"><tspan class="n">3</tspan> linker cleaved</text>
-  <text class="t" x="20" y="286"><tspan class="n">4</tspan> payload kills</text>
-  <!-- cell -->
-  <rect class="cell" x="250" y="130" width="330" height="195" rx="40"/>
-  <text class="t" x="415" y="156" text-anchor="middle">tumour cell</text>
-  <!-- antigen on membrane -->
-  <path class="ab" d="M300 130 L300 118 M292 110 L300 118 M308 110 L300 118" style="stroke:#3b82f6;stroke-width:3"/>
-  <!-- bound ADC (inverted) -->
-  <g transform="translate(300,108)">
-    <path class="ab" d="M0 -46 L0 -26 M0 -26 L-14 -2 M0 -26 L14 -2"/>
-    <path class="lk" d="M0 -46 L0 -58"/><circle class="pl" cx="0" cy="-68" r="9"/>
-  </g>
-  <text class="n" x="326" y="84">1</text>
-  <!-- internalise -->
-  <path class="arr" d="M296 166 C 310 190, 340 205, 368 218"/>
-  <text class="n" x="318" y="204">2</text>
-  <!-- lysosome -->
-  <circle cx="412" cy="236" r="38" fill="#08101e" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 4"/>
-  <circle class="pl" cx="404" cy="232" r="8"/>
-  <text class="t" x="412" y="296" text-anchor="middle">lysosome</text>
-  <text class="n" x="396" y="194">3</text>
-  <!-- release -->
-  <path class="arr" d="M452 232 C 480 226, 496 214, 514 204"/>
-  <circle class="pl" cx="530" cy="196" r="7"/><circle class="pl" cx="550" cy="214" r="5"/><circle class="pl" cx="532" cy="224" r="4"/>
-  <text class="n" x="486" y="190">4</text>
-  <text class="t" x="540" y="260" text-anchor="middle">cell death</text>
-</svg></div>
-          <figcaption><b>How an ADC works</b> · schematic. Further reading: <a href="https://www.drugdiscoverynews.com/what-are-antibody-drug-conjugates-adcs-mechanism-pipeline-and-outlook-16778">What are antibody-drug conjugates?</a>, Drug Discovery News.</figcaption>
-        </figure>
-      </div></article>
-<article class="tile half stack"><div class="copy"><div class="eyebrow">Chapter 03 · Continued</div>
-<h3>Dosing medicines where trials are hard</h3>
-<p class="intro">The Gates Foundation funds research that uses the Simcyp Simulator to work out safe doses for people who are hard to enrol in clinical trials, such as pregnant and breastfeeding women and children in low-income countries. A virtual population answers the question without putting vulnerable patients through a trial.</p>
-<ul class="facts">
-          <li><strong>Maternal health</strong><span>Modelling how medicines behave in pregnancy and breastfeeding, including antenatal corticosteroids and gestational diabetes treatment.</span></li>
-          <li><strong>Global health</strong><span>An open PBPK model repository, built with the Medicines for Malaria Venture, for dosing in malaria, Zika and sleeping sickness.</span></li>
-        </ul>
-<p class="sub">The platform I spent thirteen years on, in use on funded global health research.</p></div><div class="media">
-        <figure>
-          <div class="frame"><img src="img/simcyp-mother-baby.jpg" alt="A smiling mother lifting her baby so their foreheads touch" loading="lazy"></div>
-        </figure>
-      </div></article>
-<article class="tile half pub"><div class="eyebrow">The wider work of Simcyp and Certara</div>
-<q>Proud to have been part of a company that was doing this work, and growing fast while I was there.</q>
-<ul class="facts">
-        <li><strong>Oct 2021</strong><span>The Simcyp COVID-19 Vaccine Model won an R&amp;D 100 Award. It predicted that eight weeks between the first two doses was optimal, later confirmed by Oxford&rsquo;s Pitch study, and has been used by major pharma companies and presented to the FDA.</span></li>
-        <li><strong>Dec 2020</strong><span>Certara listed on Nasdaq (CERT).</span></li>
-      </ul>
-<small>The vaccine model is part of Certara&rsquo;s Vaccine Simulator, built by colleagues in a separate team. <a href="https://www.certara.com/pressrelease/certaras-simcyp-covid-19-vaccine-model-wins-rd-100-award/">Certara press release →</a></small></article>
-<article class="tile wide split flip"><div class="copy"><div class="eyebrow">Chapter 03 · Continued</div>
-<h3>Ten years of drawing the curves</h3>
-<p class="intro">A large part of my years on Simcyp was output and reporting. Scientists judge a simulation by its plots, so I spent a good ten years turning engine results into charts: concentration against time for a virtual population, with the variability band and observed clinical data overlaid.</p>
-<p class="intro">They were generated from the C++ engine through COM automation into Excel workbooks, so a scientist could open a result and compare it straight away.</p>
-<ul class="facts">
-          <li><strong>Curves</strong><span>Concentration–time profiles, linear for oral doses and logarithmic for intravenous ones.</span></li>
-          <li><strong>Variability</strong><span>The simulated population as a band around the mean, not a single line.</span></li>
-          <li><strong>Evidence</strong><span>Observed clinical data points overlaid, so agreement is visible at a glance.</span></li>
-        </ul></div><div class="media">
-        <figure>
-          <div class="frame"><img src="img/pbpk-plots.jpg" alt="Four plasma concentration against time plots for midazolam: oral doses on linear axes and intravenous doses on logarithmic axes, each with a simulated band and observed data points" loading="lazy"></div>
-          <figcaption><b>Typical Simcyp output</b> · predicted plasma concentration–time profiles against observed clinical data, restyled from the default colours. Excerpt from Figure 4, <i>Pharmaceutics</i> 2025, 17, 1582 (MDPI, open access), shown as an example of the kind of plot I produced.</figcaption>
-        </figure>
-      </div></article>
-<article class="tile wide people"><div class="eyebrow">People &amp; collaboration</div>
-<h3>Who I worked with, and how I helped</h3>
-<ul>
-        <li><strong>Two testers I hired</strong>Coached them on the technical detail, the test surface (interface and outputs), the scientific culture of evidence-based reasoning, and on working with different personalities. With mentoring on communication style and confidence, both went on to become department heads. I also helped hire three more testers.</li>
-        <li><strong>A junior developer</strong>Mentored them through Simcyp&rsquo;s internals, its architecture and the reporting system.</li>
-        <li><strong>The test &amp; dev teams</strong>Promoted Pluralsight training so people kept building their skills.</li>
-        <li><strong>The science team</strong>Championed a quality culture, and the case for repeatable, automated testing in simulation benchmarks.</li>
-        <li><strong>Clients in the US and Europe</strong>Gave training and support by WebEx, phone and email.</li>
-        <li><strong>Quality control &amp; auditors</strong>Worked in quality control development, took part in regulated external audits and helped develop SOPs for IT functions.</li>
-      </ul></article></section>
-<section class="tiles" id="security"><article class="tile wide people"><div class="eyebrow">2006 &ndash; 2008 &middot; CoVi Technologies</div>
-<h3>High-definition IP video, closer to the customer</h3>
-<p class="intro">Senior Software &amp; Pre-Sales Support Engineer at the UK arm of a US high-definition IP video surveillance company, heavily involved with customers. Notable customers: <b>Lloyds TSB</b> data centres, the <b>Dyson</b> factory in Wiltshire, and <b>Morrisons</b> supermarkets (petrol stations UK-wide).</p></article>
-<article class="tile wide split dark"><div class="copy"><div class="eyebrow">Chapter 04 · Security</div>
-<h2>Watching over the city</h2>
-<p class="role"><b>Senior Software &amp; Pre-Sales Support Engineer</b> · Synectics Systems, Sheffield</p>
-<p class="intro">Where I learned that software helps protect lives. Digital recording and command-and-control for some of the most high-profile security projects of the time, delivered to support first responders.</p>
-<ul class="facts">
-        <li><strong>Ring of Steel</strong><span>City of London Police security cordon, digital recording and command and control.</span></li>
-        <li><strong>Manchester</strong><span>Manchester city-centre deployment, digital recording and command and control.</span></li>
-        <li><strong>Various Casinos</strong><span>Casino security systems, digital recording with high quality audio.</span></li>
-        <li><strong>Rolls Royce</strong><span>Rolls Royce security systems, digital recording and command and control.</span></li>
-        <li><strong>500</strong><span>cameras of MPEG-2 video recorded to a 120 TB tape system in Manchester city centre.</span></li>
-        <li><strong>WinPCap</strong><span>My technology choice for capturing UDP MPEG-2 streams, which made the encoding platform viable.</span></li>
-        <li><strong>MPEG-2 demux</strong><span>Wrote the MPEG-2 stream demultiplexing and processing in the capture system.</span></li>
-        <li><strong>Motion metadata</strong><span>Motion detection results embedded as metadata in the recorded stream.</span></li>
-        <li><strong>Alarm integration</strong><span>Integrated alarm data from command-and-control systems in CCTV control rooms.</span></li>
-        <li><strong>Evidence</strong><span>Crypto hashed, secured, digital forensically traceable, evidential standard.</span></li>
-        <li><strong>Training</strong><span>Delivered training to first responders on the use of the command-and-control platform.</span></li>
-      </ul></div><div class="media">
-      <figure>
-        <div class="frame"><img src="img/synectics.jpg" alt="Synectics Synergy software overview page" loading="lazy"></div>
-        <figcaption><b>Synergy</b> · the Synectics command-and-control platform family, still protecting people and assets today.</figcaption>
-      </figure>
-    </div></article>
-<article class="tile half pub"><div class="eyebrow">When the footage mattered</div>
-<q>Our Ring of Steel recordings were used in the investigation after the London bombings of 7 July 2005.</q>
-<small>In 2003 I also helped Doncaster CID retrieve footage from 40 cameras over three days in an attempted kidnapping. The offender was jailed. <a href="http://news.bbc.co.uk/1/hi/4062023.stm">BBC News →</a></small></article>
-<article class="tile half people"><div class="eyebrow">People &amp; collaboration</div>
-<h3>Who I worked with, and how I helped</h3>
-<ul>
-        <li><strong>Customers and key stakeholders</strong>Worked directly with them to understand evidential and operating requirements in command-and-control centres, including local councils and other security-sensitive sites.</li>
-        <li><strong>Colleagues in development</strong>Helped build functional, performant video capture and playback systems.</li>
-        <li><strong>The bid team</strong>Contributed to verifying technical requirements on the bids for several large projects, which helped the company generate an estimated &pound;20M in revenue over two years.</li>
-      </ul></article></section>
-<section class="tiles labs" id="labs"><div class="tile wide dark center"><div class="eyebrow">Chapter 05 · Labs</div>
-<h2>Tools I build to learn fast</h2>
-<p class="lede">Side projects, newest first: security tooling, company research, practical AI tooling, offline learning, a game or two, a little pharmacokinetics and GPU rendering streamed over WebRTC.</p></div>
-<article class="tile wide card feature"><div class="art"><img src="img/moleculeexplore.jpg" alt="A ball-and-stick caffeine molecule rendered by Unity and streamed to Chrome, with a WebRTC stats overlay showing NVENC H.264 at 1280x720 and 60 fps" loading="lazy"></div>
-<div class="body">
-          <h3>MoleculeExplore <span class="fun">Proof of concept</span></h3>
-          <p>Claude built this one end to end, with a Unity scene as the render source. A Unity player renders a caffeine molecule on an NVIDIA GPU, encodes it to H.264 with NVENC and streams it over WebRTC to a plain HTML page in Chrome. Pointer, wheel and key input go back over data channels, and the server decides what they do: orbit, grab and rotate, zoom. The idea was mine. Claude did the design, code, builds, testing and docs, driving the Unity editor through the Unity MCP server.</p>
-          <p>Latency is measured in the frame itself. The server draws the number of the last input it applied as black and white cells, and the page reads them back from the decoded video. On localhost, the median from input to the frame on screen is 70 ms at 1280×720 and 60 fps.</p>
-          <div class="tags"><span>Unity</span><span>C#</span><span>WebRTC</span><span>NVENC</span><span>Unity MCP</span><span>Claude Code</span></div>
-          <a class="more" href="https://github.com/pahayward/MoleculeExplore">github.com/pahayward/MoleculeExplore →</a>
-        </div></article>
-<article class="tile half card"><div class="art"><img src="img/secdash.jpg" alt="SecDash overview: a security posture score of 41 out of 100, findings by severity, and host, attack surface and system pressure panels" loading="lazy"></div>
-<div class="body">
-          <h3>SecDash</h3>
-          <p>A local security dashboard for a Debian host. It audits the trust store and X.509 chains, live TLS services, SSH, the firewall, open sockets, kernel hardening, identities, containers and the APT supply chain, then scores the machine out of 100 and explains each finding. Host details are blurred in this screenshot.</p>
-          <div class="tags"><span>Python</span><span>Debian</span><span>Security</span><span>TLS / X.509</span></div>
-        </div></article>
-<article class="tile half card"><div class="art"><img src="img/co-research.jpg" alt="Co-Research company map of Cambridge Science Park, with filters for company size, legal type and industry, and a company detail panel" loading="lazy"></div>
-<div class="body">
-          <h3>Co-Research</h3>
-          <p>Company research by geography. About 5.6 million UK companies are pinned on a map, filtered by size, legal type and SIC industry. Pick a pin for the company record, a deep-dive search and links out to Companies House, Google and Street View.</p>
-          <div class="tags"><span>Companies House</span><span>Maps</span><span>OpenStreetMap</span><span>Research</span></div>
-        </div></article>
-<article class="tile third card"><div class="art"><img src="img/companieshousemcp.svg" alt="An AI agent question goes through an MCP server to a local database of UK companies" loading="lazy"></div>
-<div class="body">
-          <h3>Companies House MCP</h3>
-          <p>An MCP server that sits in front of the Companies House bulk file of about 5.7 million UK companies, loaded into a local SQLite database with a trigram search index. An agent can ask for companies by name, find them by postcode and SIC code, or pull a full record, in milliseconds. It also has an optional HTTP API.</p>
-          <div class="tags"><span>MCP</span><span>Python</span><span>SQLite</span><span>FTS5</span></div>
-          <a class="more" href="https://github.com/pahayward/CompaniesHouseMCP">github.com/pahayward/CompaniesHouseMCP →</a>
-        </div></article>
-<article class="tile third card"><div class="art"><img src="img/cvapp.png" alt="CVApp recruiter assistant: profile page and CV request form" loading="lazy"></div>
-<div class="body">
-          <h3>CVApp</h3>
-          <p>A full-stack RAG application with an MCP backend that lets recruiters generate role-tailored CVs from a single, verified source of career facts, with a do-not-claim list built in.</p>
-          <div class="tags"><span>Python</span><span>MCP</span><span>RAG</span><span>Claude</span></div>
-          <a class="more" href="https://edgy-sled-confusion.ngrok-free.dev/">Try it live →</a>
-        </div></article>
-<article class="tile third card"><div class="art"><img src="img/advertmcp.svg" alt="Product graphics, a sample advert and a prompt flow through an MCP tool into a finished advert" loading="lazy"></div>
-<div class="body">
-          <h3>AdvertMCP</h3>
-          <p>An MCP server that is one distinct step in an advertising chain. It accepts individual product graphics, a sample advert and a prompt, and builds the advert. An LLM in an advertising workflow can request one with a single tool call.</p>
-          <div class="tags"><span>MCP</span><span>LLM tools</span><span>Advertising</span><span>Image generation</span></div>
-        </div></article>
-<article class="tile third card"><div class="art"><img src="img/logomcp.svg" alt="A headless browser inspects a company website and picks out the most likely logo" loading="lazy"></div>
-<div class="body">
-          <h3>LogoMCP</h3>
-          <p>An MCP server that looks up a company&rsquo;s logo, mainly from its own website, using Puppeteer and headless Chrome to make a best guess at the company icon. An LLM uses it to get a probable logo when generating customised adverts and branded merchandise.</p>
-          <div class="tags"><span>MCP</span><span>Puppeteer</span><span>Headless Chrome</span><span>Branding</span></div>
-        </div></article>
-<article class="tile third card"><div class="art"><img src="img/pkexplorer.png" alt="Caffeine PK explorer: dose list, body weight and half-life controls beside a concentration-time curve" loading="lazy"></div>
-<div class="body">
-          <h3>Caffeine PK explorer <span class="fun">Just for fun</span></h3>
-          <p>A small pharmacokinetics sandbox: add coffees, teas and energy drinks, and watch the concentration curve build and clear. A one-compartment model with first-order absorption and elimination, doses superposed, and half-life presets for smokers and oral-contraceptive users. Plain JavaScript, no dependencies, with the model unit-tested against its closed-form results.</p>
-          <div class="tags"><span>JavaScript</span><span>PK modelling</span><span>Canvas</span></div>
-          <p class="note">Not published yet.</p>
-        </div></article>
-<article class="tile third card"><div class="art"><img src="img/fluttertrain.jpg" alt="flutterTrain course library, lesson and quiz screens" loading="lazy"></div>
-<div class="body">
-          <h3>flutterTrain</h3>
-          <p>An offline Android course app with runnable code. Python and Go execute on the phone itself, using an embedded CPython and a Go interpreter, with courses on Python, Go and SQL and a timed exam simulator.</p>
-          <div class="tags"><span>Flutter</span><span>Chaquopy</span><span>Gomobile</span><span>SQLite</span></div>
-          <p class="note">Private repository.</p>
-        </div></article>
-<article class="tile third card"><div class="art"><img src="img/vsnavmcp.jpg" alt="VsNavMcp README with walkthrough screenshot in Visual Studio" loading="lazy"></div>
-<div class="body">
-          <h3>VsNavMcp</h3>
-          <p>An MCP server that lets Claude pin each explanation beside the actual line in a running Visual Studio and step you through a change set. No plugin: it drives VS through EnvDTE COM interop and the Running Object Table. Built and tested against a large production .NET solution.</p>
-          <div class="tags"><span>MCP</span><span>C#</span><span>Visual Studio</span><span>COM</span></div>
-          <a class="more" href="https://github.com/pahayward/VsNavMCP">github.com/pahayward/VsNavMCP →</a>
-        </div></article>
-<article class="tile third card"><div class="art"><img src="img/reelwords.png" alt="ReelWords: six spinning letter reels in a retro slot-machine UI" loading="lazy"></div>
-<div class="body">
-          <h3>ReelWords <span class="fun">Just for fun</span></h3>
-          <p>A two-player word game on six spinning slot-machine reels, with a JoseBot opponent that searches letter permutations against a 163,000-word trie. Plays in the console or the browser, with a REST API in between.</p>
-          <div class="tags"><span>C#</span><span>.NET 10</span><span>Minimal API</span><span>Docker</span></div>
-          <a class="more" href="https://github.com/pahayward/reelwords">github.com/pahayward/reelwords →</a>
-        </div></article>
-<article class="tile third card"><div class="art"><img src="img/tb-screenshot3.png" alt="TriageBay bookings review queue" style="aspect-ratio:auto;object-fit:contain" loading="lazy"></div>
-<div class="body">
-          <h3>TriageBay</h3>
-          <p>A chat-first garage triage and booking system built as an interview exercise. An LLM turns a customer’s free-text fault into a structured record, safety issues are flagged by the prompt and re-checked in deterministic code, and a human adviser stays in the loop at each gate. Developed against a local gpt-oss-20b in LM Studio, with 70 unit tests over the conversation state machine.</p>
-          <div class="tags"><span>C#</span><span>.NET</span><span>LM Studio</span><span>Local LLM</span><span>Guardrails</span></div>
-          <a class="more" href="https://github.com/pahayward/GarageTriageBay">github.com/pahayward/GarageTriageBay →</a>
-        </div></article></section>
-<section class="tiles" id="skills"><div class="tile wide center"><div class="eyebrow">Toolkit</div>
-<h2>What I reach for</h2></div>
-<article class="tile quarter cap"><h3>Build</h3><ul><li>C# / .NET (Core, 10)</li><li>TypeScript, React</li><li>Python, Go, Dart / Flutter</li><li>C++, WPF / MVVM</li></ul></article>
-<article class="tile quarter cap"><h3>Cloud &amp; delivery</h3><ul><li>Azure: Functions, Service Bus, SignalR, Key Vault</li><li>Azure SQL / SQL Server</li><li>Docker, Bicep IaC, CI/CD</li><li>Application Insights, OpenTelemetry</li></ul></article>
-<article class="tile quarter cap"><h3>Secure &amp; compliant</h3><ul><li>GDPR / CCPA / LGPD consent</li><li>TLS, key exchange, secrets management</li><li>Anonymised, regulated data</li></ul></article>
-<article class="tile quarter cap"><h3>Practice</h3><ul><li>AI-assisted development (Claude Code)</li><li>Building AI tooling in Go, Dart and Flutter</li><li>xUnit, TDD, QA strategy</li><li>Mentoring, stakeholder translation</li></ul></article>
-<article class="tile wide"><ul class="facts">
-      <li><strong>Education</strong><span>BSc (Hons) Software Engineering, 2:1, Sheffield Hallam University. Specialising in C/Unix and image processing.</span></li>
-      <li><strong>Publication</strong><span>Biopharmaceutics data management system for anonymised data sharing and curation: First application with OrBiTo IMI project. Comput Methods Programs Biomed, 2017.</span></li>
-      <li><strong>Past Training</strong><span>AWS developer course series on edX: building, deploying and optimising on AWS (2019–2020). Coursera: Android mobile and cloud services (2014–2015), pattern-oriented software architectures for concurrent and networked systems (2013), and data science with R (2013–2014). PRINCE2 Practitioner (2010), since lapsed. MBA Fundamentals (Yr1)</span></li>
-      <li><strong>Current Interests</strong><span>Machine learning, cloud architecture, and software engineering best practices, Azure & MS AI Foundry.</span></li>
-    </ul></article></section>
-<section class="tiles" id="contact"><div class="tile wide dark center contact"><div class="eyebrow">Contact</div>
-<h2>Got a bottleneck worth fixing?</h2>
-<p class="intro">Open to Senior and Lead .NET &amp; Azure roles, remote or hybrid.</p><div class="links">
-        <a class="btn solid" href="mailto:philip.hayward@outlook.com">philip.hayward@outlook.com</a>
-        <a class="btn" href="https://github.com/pahayward">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/pahayward">LinkedIn</a>
-      </div></div></section>
-</main>
-<footer><span>© 2026 Phil Hayward</span>
-<span>Product screenshots belong to their respective owners.</span></footer>
+        <div class="grp"><span>Orbit</span><button id="orbitBtn" aria-pressed="true">On</button></div>
+        <div class="grp"><span>Nodes</span><button id="minus" aria-label="Fewer nodes">−</button><span class="count" id="count">8</span><button id="plus" aria-label="More nodes">+</button></div>
+      </div>
+    </section>
+
+    <section class="panel data" aria-label="Data panel" aria-live="polite">
+      <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+      <div class="wipe"></div>
+      <div class="phead"><span class="ttl">DATA.PANEL</span><span class="path" id="crumb"></span><span class="pill idle" id="dataState"><span class="dot"></span>OVERVIEW</span></div>
+      <div class="pbody" id="pbody"></div>
+    </section>
+  </main>
+
+  <footer class="statusbar">
+    <span id="route">~/profile</span>
+    <span class="sp"></span>
+    <span class="hide-sm"><kbd>←</kbd> <kbd>→</kbd> cycle · <kbd>esc</kbd> overview</span>
+    <span class="hide-sm">© 2026 Phil Hayward · screenshots belong to their owners</span>
+    <span id="fps">60 FPS</span>
+  </footer>
 </div>
+<div class="scanlines"></div>
+
 <script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.rail ol a')),map={};
-  links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
-  if(!('IntersectionObserver' in window))return;
-  var spy=new IntersectionObserver(function(es){es.forEach(function(e){
-    if(e.isIntersecting){links.forEach(function(a){a.classList.remove('on')});if(map[e.target.id])map[e.target.id].classList.add('on')}
-  })},{rootMargin:'-45% 0px -50% 0px'});
-  Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)spy.observe(el)});
+(() => {
+  // ================= CONTENT =================
+  // Sources reconciled: portfolio site (pahayward.github.io), CV (Nov 2026), LinkedIn profile, PubMed.
+  const IMG = 'img/';
+  const CV = 'https://edgy-sled-confusion.ngrok-free.dev/';
+  const GH = 'https://github.com/pahayward';
+  const LI = 'https://www.linkedin.com/in/pahayward';
+  const MAIL = 'mailto:philip.hayward@outlook.com';
+  const PUBMED = 'https://pubmed.ncbi.nlm.nih.gov/28254086/';
+
+  // item: name, short, blurb, desc, stats [[k,v]], lines [], tags [], links [[label,url]], img, cap, quote {text, by, role}
+  const I = (o) => o;
+  const SECTIONS = {
+    profile: {
+      label:'Profile', years:'Available now', core:'PROFILE', unit:'NODES', code:'ID', verb:'cat ~/profile/',
+      hero:true,
+      title:'Phil Hayward',
+      role:'Senior / Lead .NET &amp; Azure Developer <span>· Doncaster, UK · remote, hybrid or on-site</span>',
+      tagline:'Find the bottleneck. Ship the fix.',
+      desc:'Full-stack engineer specialising in C#/.NET and Azure, building secure, event-driven systems. Most recently I modernised a marketing-technology platform and built its AI features, using Claude Code to speed up UI work while keeping architecture, security and back-end workflows under my own control. Earlier roles in security video, pharmaceutical simulation and online games gave me deep C++ and C# grounding for complex integrations — and I have travelled worldwide to gather requirements, train customers and support them on site.',
+      quote:{text:'His blend of technical expertise, calm leadership, and collaborative spirit makes him an asset to any software development project.', by:'Pedro Marques da Silva', role:'Senior Director of Engineering, Scopely · worked with Phil on Avakin Life'},
+      stats:[['Years in software','20+'],['Peak monthly players','1M'],['Emails rendered / week','16,000'],['Release time','4 h → 20 min']],
+      actions:[['Get in touch','#/profile/contact',1],['Latest work','#/commerce/rebuilding-the-engine',0],['GitHub',GH,0],['LinkedIn',LI,0]],
+      items:[
+        I({name:'The Thread', short:'THREAD', blurb:'Find the bottleneck. Ship the fix — across five industries.',
+          desc:'The common line through marketing tech, games, pharma and security: sit close to the people using the software, measure where the time goes, and ship the fix — a deployment pipeline, a network stack, a million-point regression check or a city’s CCTV archive.',
+          stats:[['Years in software','20+'],['Peak MAU','1M'],['Pharma partners','13'],['Cameras','500']],
+          lines:['2024–26 · marketing tech · Brand ’n Deliver · .NET 10, Azure, AI','2021–24 · online games · Lockwood / Avakin Life · networking & security','2008–21 · pharma · Certara / Simcyp · virtual clinical trials','2006–08 · IP video · CoVi Technologies','earlier · city-scale CCTV · Synectics','always · labs · MCP servers & side projects'],
+          tags:['Marketing tech','Games','Pharma','Security','Banking clients','Labs']}),
+        I({name:'Toolkit', short:'TOOLKIT', blurb:'C#/.NET 10 and Azure at the core, React/TypeScript on top, C++ underneath.',
+          desc:'A full-stack toolkit centred on C# and Azure, with React/TypeScript on the front end, C++ for the low-level work, and Python throughout for prototyping, data and AI.',
+          stats:[['Primary','C# / .NET 10'],['Cloud','Azure'],['Front end','React 18 / TS'],['Low level','C++20']],
+          lines:['c#/.net · .NET 10, ASP.NET Core, REST APIs, Entity Framework, WPF/MVVM, MVC','c++ · C++20, STL, MFC, Boost, OpenMP, POSIX, TCP/IP, UDP, RS-232/485','client · React 18, TypeScript, CSS, Fabric.js, Axios','python · prototyping, data science, pytest, ETL, AI tooling','azure · Functions, Service Bus, SignalR, Key Vault, Managed Identities, Defender, App Insights, Container Apps, Semantic Search, AI Foundry','delivery · Bicep, PowerShell/bash, Azure DevOps, CI/CD, Git PR flow','ai · Claude Code, GitHub Copilot, OpenCode, OpenRouter, MCP agents','architecture · Clean Architecture, event-driven, portable Docker or serverless'],
+          tags:['C#','.NET 10','ASP.NET Core','Entity Framework','Azure','Bicep','Docker','React','TypeScript','C++20','Python','SQL','xUnit','Claude Code','MCP']}),
+        I({name:'Leadership', short:'LEAD', blurb:'Founded a QA team, line-managed, hired, and grew people into managers.',
+          desc:'Leadership has followed the work: founding the Simcyp QA function around a tool I built, hiring and line-managing, developing reports into line managers, mentoring juniors at Lockwood and Brand ’n Deliver, and leading small teams on projects like OrBiTo.',
+          stats:[['QA team built','0 → 5'],['Grown into managers','2'],['Juniors mentored','2']],
+          lines:['founded simcyp qa function · hired testers · grew to 5','line management · 1-to-1s · performance reviews · coaching','developed two reports into line managers','built a 3-developer team for orbito','mentored juniors · code review · cryptography guidance','scrum / agile delivery'],
+          tags:['Mentoring','Line management','Hiring','1-to-1s','Scrum / Agile','Code review']}),
+        I({name:'Security & Compliance', short:'SECURE', blurb:'Crypto, TLS, GDPR, secrets — and evidence-grade data from CCTV to clinical.',
+          desc:'Security runs through every chapter: chain-of-evidence checksums on CCTV footage, anonymised clinical data and CFR Part 11 records in pharma, Diffie-Hellman login hardening and worldwide GDPR consent in games, and secrets remediation, Defender scanning and endpoint analysis on Azure.',
+          stats:[['Regimes','GDPR · CCPA · LGPD'],['Clinical','CFR Part 11']],
+          lines:['secrets remediation → azure key vault · managed identities','azure defender malware scanning · strix endpoint analysis','tls hardening · cipher review · diffie-hellman key exchange','gdpr / ccpa / lgpd consent rollout (sole engineer)','anonymised clinical data · cfr part 11','cryptographic chain of evidence for video'],
+          tags:['Cryptography','TLS','GDPR','Key Vault','Azure Defender','CFR Part 11','Cybersecurity']}),
+        I({name:'Recommendations', short:'REFS', blurb:'What colleagues at Avakin Life and Simcyp say.',
+          desc:'Recommendations from people I have worked with — a senior engineering director from the Avakin Life team, and a former Simcyp colleague now a Staff Fellow at the FDA.',
+          quote:{text:'His ability to work independently while also integrating seamlessly into team efforts made him a truly well-rounded senior engineer.', by:'Pedro Marques da Silva', role:'Senior Director of Engineering, Scopely · Oct 2024'},
+          stats:[['Received','2'],['Given','3']],
+          lines:['pedro marques da silva · avakin life · security, networking, compliance, sdk integration','  “calm and composed demeanor, even in high-pressure situations”','kairui (kevin) feng phd · now staff fellow at fda · simcyp team','  “he is good at problem solving” — bayesian algorithms work'],
+          tags:['Calm under pressure','Autonomy','Problem solving','Collaboration'],
+          links:[['Read on LinkedIn',LI]]}),
+        I({name:'Publication', short:'PAPER', blurb:'Peer-reviewed: OrBiTo data management system, CMPB 2017.',
+          desc:'Co-author (second of eight) of “Biopharmaceutics data management system for anonymised data sharing and curation: First application with OrBiTo IMI project”, describing the system I helped build for 13 pharmaceutical partners.',
+          stats:[['Journal','Comput Methods Programs Biomed'],['Year','2017'],['Position','2nd of 8']],
+          lines:['lacy-jones k, hayward p, andrews s, gledhill i, mcallister m, abrahamsson b, rostami-hodjegan a, pepin x','comput methods programs biomed. 2017;140:1–10','pmid 28254086'],
+          tags:['Peer-reviewed','Data sharing','Anonymisation','Pharma'],
+          links:[['PubMed',PUBMED]]}),
+        I({name:'Certifications', short:'CERTS', blurb:'16 credentials — AWS, Android & cloud, data science, PRINCE2 — and three in progress.',
+          desc:'Continuous learning alongside the day job: an AWS developer series, Android and cloud services, concurrent architecture patterns, a Johns Hopkins data science track, PRINCE2 Practitioner — plus LinkedIn skill assessments passed in C++, C, AWS, Scala, cybersecurity, REST APIs and Agile.',
+          stats:[['Credentials','16'],['In progress','3'],['Skill assessments','7']],
+          lines:['studying · Azure AI Apps & Agents Developer Associate (AI-103)','studying · Python Institute PCCP · Scrum.org PSM I','2019–20 · AWS Developer: Building, Deploying, Optimizing on AWS · edX','2021 · Introduction to FinTech · edX','2023 · Google Ads Apps certification','2013 · Pattern-Oriented Software Architectures (concurrent & networked) · Coursera','2014–15 · Android: mobile apps, cloud services, concurrency, communication · Coursera','2013–14 · Johns Hopkins data science: Toolbox, R Programming, Getting & Cleaning Data · Coursera','2013 · Introduction to Data Science (Big Data) · Coursera','2010 · PRINCE2 Practitioner · APMG','2017 · First Aid at Work · St John Ambulance'],
+          tags:['AWS','Azure AI-103','PCCP','PSM I','Android','Data science','R','PRINCE2']}),
+        I({name:'Education', short:'EDU', blurb:'BSc (Hons) Software Engineering, 2:1 — Sheffield Hallam.',
+          desc:'BSc (Hons) Software Engineering at Sheffield Hallam University, graduating with a 2:1 and specialising in medical image processing, built in C on Linux with a Motif UI.',
+          stats:[['Degree','BSc (Hons)'],['Class','2:1'],['Specialism','Medical imaging']],
+          lines:['bsc (hons) software engineering · 2:1','sheffield hallam university','specialism: medical image processing','c · linux · motif ui'],
+          tags:['Software Engineering','C','Linux','Image processing']}),
+        I({name:'Contact', short:'CONTACT', blurb:'Available now for Senior and Lead .NET, Azure and AI roles.',
+          desc:'Available immediately for Senior and Lead .NET, Azure and AI-assisted development roles. Based in Doncaster; remote, or hybrid across Yorkshire and the North West. British citizen. Got a bottleneck worth fixing?',
+          stats:[['Status','Available now'],['Seeking','Senior / Lead'],['Mode','Remote / Hybrid']],
+          lines:['email · philip.hayward@outlook.com','linkedin · linkedin.com/in/pahayward','github · github.com/pahayward','location · Doncaster, UK · Yorkshire & North West'],
+          links:[['Email me',MAIL],['LinkedIn',LI],['GitHub',GH]]}),
+      ]
+    },
+
+    commerce: {
+      label:'Commerce', years:'2024–2026', core:'COMMERCE', unit:'BUILDS', code:'BND', verb:'trace bnd --component ',
+      chapter:'Chapter 01 · Marketing technology',
+      title:'Brand ’n Deliver',
+      role:'Senior Full Stack &amp; AI Developer <span>· Sheffield, hybrid · Dec 2024 – Oct 2026</span>',
+      desc:'One of three developers on a .NET 10 and Azure platform producing personalised emails and branded content. I owned the move to containerised, event-driven architecture, infrastructure as code and security hardening, and led the collage editor, AI features and supplier integrations.',
+      stats:[['Emails / week','16,000'],['Release time','4 h → 20 min'],['Codebase','470+ files'],['Team','3 devs']],
+      items:[
+        I({name:'Rebuilding the Engine', short:'ENGINE', blurb:'Functions → .NET 10 containers, Bicep IaC: releases from ~4 hours to 20 minutes.',
+          desc:'Led the migration of Azure Functions into Docker containers on .NET 10 — a controlled startup environment with dependencies like Puppeteer pre-installed, batch work as container jobs, and scale-out. Wrote the platform’s Bicep infrastructure as code and a PowerShell deployment orchestrator.',
+          stats:[['Release before','~4 h'],['Release after','20 min'],['Faster','~90%']],
+          lines:['azure functions → .net 10 docker containers','puppeteer pre-installed · container batch jobs · scale-out','bicep infrastructure as code','powershell deployment orchestrator','release: ~half a day manual → ~20 minutes'],
+          tags:['.NET 10','Docker','Container Apps','Bicep','PowerShell','CI/CD'],
+          img:'brandndeliver.jpg', cap:'Brand ’n Deliver'}),
+        I({name:'AI Advert Platform', short:'PLATFORM', blurb:'AI makes the artwork, a designer approves, code places each logo.',
+          desc:'Design-time flow: the AI advert wizard calls a studio service backed by Gemini 2.5 via OpenRouter; a designer approves the artwork and marks logo areas; results land in Azure SQL and Blob Storage.',
+          stats:[['Colours','12'],['Logo areas','7'],['Model','Gemini 2.5']],
+          lines:['ai advert wizard → studio service','studio → gemini 2.5 via openrouter','designer approval + logo-area marking','persist → azure sql + blob storage'],
+          tags:['.NET','Azure','Gemini 2.5','OpenRouter','Azure SQL','Blob Storage'],
+          img:'bnd-arch-design.png', cap:'Design-time architecture'}),
+        I({name:'Send Pipeline', short:'RUNTIME', blurb:'One Service Bus message per email; KEDA-scaled jobs; SignalR live progress.',
+          desc:'Run-time flow: an admin campaign fans out to a Service Bus queue — one message per email — consumed by Azure Container Apps jobs scaled by KEDA, sending via Mailjet with a CRM webhook back. Service Bus also drives the graphics, logo-finding and AI advert pipelines, with SignalR streaming progress to the admin UI.',
+          stats:[['Msg per email','1'],['Scaling','KEDA'],['Progress','SignalR']],
+          lines:['admin ui → campaign','campaign → service bus (1 msg / email)','container apps jobs ← keda autoscale','mailjet send → crm webhook','graphics · logo-finding · ai advert queues','signalr live progress for long-running jobs'],
+          tags:['Service Bus','Container Apps','KEDA','SignalR','Mailjet'],
+          img:'bnd-arch-runtime.png', cap:'Run-time architecture'}),
+        I({name:'Collage Editor', short:'COLLAGE', blurb:'WYSIWYG drag-and-drop editor with a custom mesh-warp engine.',
+          desc:'Requested by sales and the lead designer: we prototyped and designed the data schema together, then I built a drag-and-drop WYSIWYG editor with a custom mesh-warp engine in React, TypeScript and Fabric.js on a C#/.NET back end. Its API puts it in the render pipeline for emails reaching 16,000 people a week.',
+          stats:[['Reach / week','16,000'],['Canvas','Fabric.js']],
+          lines:['co-designed schema with sales + lead designer','react + typescript + fabric.js ui','custom mesh-warp engine','c#/.net api · service bus back end','part of the weekly email render pipeline'],
+          tags:['React','TypeScript','Fabric.js','.NET','REST API'],
+          img:'collage-editor.jpg', cap:'Collage editor'}),
+        I({name:'AI Features', short:'AI', blurb:'AI adverts, cognitive search, company classification, LLM-written sales emails.',
+          desc:'Added AI throughout the product: Gemini-generated advert templates with a designer in the loop, cognitive search, company classification from legacy data and web search, and individualised sales-analysis email campaigns written by an LLM — plus an AI marketing agent.',
+          stats:[['Model','Gemini 2.5'],['Gateway','OpenRouter']],
+          lines:['ai advert templates · designer approval','cognitive search','company classification · legacy data + web search','individualised llm-generated sales emails','ai market agent'],
+          tags:['Gemini','OpenRouter','Azure AI Search','LLM','Human-in-the-loop'],
+          img:'ai-adverts.jpg', cap:'AI advert wizard'}),
+        I({name:'Artwork Editor', short:'ARTWORK', blurb:'Clip paths and perspective warp for placing logos on products.',
+          desc:'An artwork editor in TypeScript and C# for clip paths and perspective warp, so customer logos sit convincingly on product imagery — part of wider graphics-pipeline optimisation and admin graphics maintenance.',
+          stats:[['Front','TypeScript'],['Back','C#']],
+          lines:['clip-path editing','perspective warp','logo placement','graphics pipeline optimisation'],
+          tags:['TypeScript','C#','Canvas'],
+          img:'artwork-editor.jpg', cap:'Artwork editor'}),
+        I({name:'Security Hardening', short:'SECURE', blurb:'Secrets into Key Vault, Defender malware scanning, endpoint analysis.',
+          desc:'Led a secrets remediation that moved configuration into Azure Key Vault, integrated Azure Defender for malware scanning of uploads, and ran Strix automated endpoint analysis with remediation.',
+          stats:[['Secrets','→ Key Vault'],['Scanning','Defender']],
+          lines:['secrets remediation → azure key vault','managed identities','azure defender malware scanning','strix endpoint analysis + remediation'],
+          tags:['Key Vault','Azure Defender','Managed Identities','AppSec']}),
+        I({name:'Observability', short:'OBSERVE', blurb:'App Insights + OpenTelemetry, then a critical login failure fixed.',
+          desc:'Introduced Application Insights and OpenTelemetry where logs were too disorganised to diagnose problems — then used them to fix a critical production login failure for high-volume accounts by removing bulk session data and adding a paged API. Added post-incident analysis and an application map dashboard.',
+          stats:[['Incident','Login failure'],['Fix','Paged API']],
+          lines:['application insights + opentelemetry','diagnosed high-volume account login failure','removed bulk session data · paged api','post-incident analysis · application map'],
+          tags:['App Insights','OpenTelemetry','Diagnostics','SQL']}),
+        I({name:'Supplier Integrations', short:'SUPPLY', blurb:'Two supplier APIs, XML feeds and price auditing into Azure SQL.',
+          desc:'Led the integration of two primary supplier APIs — XML product feeds, webhooks tested in Postman, automated price auditing — with Python and C# ETL pipelines into Azure SQL.',
+          stats:[['Suppliers','2'],['Target','Azure SQL']],
+          lines:['xml product feeds','webhooks · postman','automated price auditing','python + c# etl → azure sql'],
+          tags:['ETL','C#','Python','XML','Azure SQL','Postman']}),
+        I({name:'One Platform, Two Brands', short:'BRANDS', blurb:'Brand ’n Deliver and Ideasbynet — standards, storefront, tests, mentoring.',
+          desc:'A single 470+ file platform serving Brand ’n Deliver and Ideasbynet. Defined API standards, introduced xUnit TDD with mocking, maintained the React storefront (including JWT basket fixes), and mentored a junior developer through reviews.',
+          stats:[['Brands','2'],['Files','470+'],['Tests','xUnit TDD']],
+          lines:['api standards across 470+ files','xunit tdd + mocking','react storefront · jwt basket fixes','admin interface extensions','mentored junior developer · pr reviews'],
+          tags:['xUnit','TDD','React','JWT','Code review','Mentoring'],
+          img:'ideasbynet.jpg', cap:'Ideasbynet'}),
+        I({name:'Architecture Review', short:'REVIEW', blurb:'19-slide architecture review deck with speaker notes.',
+          desc:'A 19-slide architecture review of the platform, with speaker notes — the before and after of moving from coupled functions to queued, containerised jobs.',
+          stats:[['Slides','19'],['Size','1.6 MB']],
+          lines:['before / after architecture','queue-based fan-out','deployment automation','speaker notes included'],
+          tags:['Architecture','PPTX'],
+          links:[['Download deck','downloads/phil-hayward-bnd-architecture-review.pptx']]}),
+      ]
+    },
+
+    games: {
+      label:'Games', years:'2021–2024', core:'GAMES', unit:'SYSTEMS', code:'AVK', verb:'netstat avakin --system ',
+      chapter:'Chapter 02 · Consumer scale',
+      title:'Lockwood Publishing',
+      role:'Lead Networking Software Engineer <span>· Avakin Life · Nottingham, remote · Nov 2021 – Oct 2024</span>',
+      desc:'Networking and security lead on Avakin Life, a free-to-play 3D social game averaging 500,000 monthly players and peaking at a million — Unity clients talking over TLS to Go and Lua services on AWS.',
+      quote:{text:'Calm and composed demeanor, even in high-pressure situations … a stabilizing presence within the team.', by:'Pedro Marques da Silva', role:'Senior Director of Engineering, Scopely'},
+      stats:[['Monthly players','500K–1M'],['Consent vendors assessed','~20'],['Test devices','30'],['Bots banned','10,000s']],
+      items:[
+        I({name:'Avakin Life', short:'AVAKIN', blurb:'Free-to-play 3D social world — Unity over TLS to Go and Lua on AWS.',
+          desc:'A free-to-play 3D social world first released in December 2013. Unity clients connect over IP/TLS to Golang and Lua services on AWS, averaging 500,000 monthly players and peaking at a million.',
+          stats:[['Avg MAU','500K'],['Peak MAU','1M'],['Launched','Dec 2013']],
+          lines:['unity client','ip / tls transport','golang + lua services on aws','global player base'],
+          tags:['Unity','C#','Go','Lua','AWS','TLS'],
+          img:'avakin-plaza.jpg', cap:'Avakin Life', links:[['Game review','https://www.gaming.net/reviews/avakin-life-review/']]}),
+        I({name:'Privacy Consent', short:'CONSENT', blurb:'Sole owner of GDPR consent, from research to worldwide rollout.',
+          desc:'Took GDPR, CCPA and LGPD consent compliance from research to worldwide rollout as sole technical owner — choosing Usercentrics from about 20 providers on compatibility, cost and legal compliance, and delivering across Legal, Marketing, Tech and Finance under revenue-impacting deadlines.',
+          stats:[['Vendors assessed','~20'],['Chosen','Usercentrics'],['Rollout','Worldwide']],
+          lines:['regulations: gdpr · ccpa · lgpd','vendor evaluation (~20)','selected usercentrics','stakeholders: legal · marketing · tech · finance','worldwide rollout under revenue deadlines'],
+          tags:['GDPR','CCPA','LGPD','Usercentrics','Stakeholders'],
+          img:'avakin-style.jpg', cap:'Avakin Life'}),
+        I({name:'Secure Login', short:'LOGIN', blurb:'Diffie-Hellman key exchange and client nonce hashing.',
+          desc:'Hardened login against attack by adding cryptographic difficulty to the API surface — a Diffie-Hellman key exchange and a salted client nonce hash.',
+          stats:[['Key exchange','Diffie-Hellman'],['Nonce','Salted hash']],
+          lines:['diffie-hellman key exchange','client nonce (salt) hash','added cryptographic difficulty to api surface'],
+          tags:['Security','Cryptography','Authentication']}),
+        I({name:'Network Stack', short:'NETWORK', blurb:'Unmaintainable BouncyCastle stack replaced with HTTP/2.',
+          desc:'Replaced an unmaintainable BouncyCastle client network stack with an up-to-date one supporting HTTP/2 REST calls, fixing network stability and speed issues — and made asset downloads work smoothly over slow, unreliable mobile connections.',
+          stats:[['Protocol','HTTP/2'],['Replaced','BouncyCastle']],
+          lines:['legacy bouncycastle stack retired','http/2 rest calls','resilient asset downloads on poor mobile links'],
+          tags:['Unity','C#','HTTP/2','TLS','Networking']}),
+        I({name:'Telemetry & Bot Hunting', short:'BOTS', blurb:'TLS/TCP telemetry and Wireshark helped ban tens of thousands of bots.',
+          desc:'Added real-time TCP/IP and TLS telemetry and reviewed handshakes and cipher suites with Wireshark to track bad actors using unauthorised clients — helping the security team identify and ban tens of thousands of bots.',
+          stats:[['Bots banned','10,000s']],
+          lines:['real-time tcp/ip + tls telemetry','wireshark handshake + cipher review','unauthorised client detection','bans handed to security team'],
+          tags:['Wireshark','TLS','Telemetry','Anti-abuse'],
+          img:'avakin-dancefloor.jpg', cap:'Avakin Life'}),
+        I({name:'Shared Audio Streaming', short:'AUDIO', blurb:'In-game, cross-client shared music streaming.',
+          desc:'In-game feature work in Unity: concurrent, cross-client shared audio streaming, so players in the same space hear the same music together.',
+          stats:[['Engine','Unity']],
+          lines:['concurrent audio streams','cross-client sync','shared in-game music experience'],
+          tags:['Unity','C#','Audio','Real-time']}),
+        I({name:'Android Test Farm', short:'ANDROID', blurb:'30 devices revived: pytest + Appium, CPU / thermal / power telemetry.',
+          desc:'Brought an inherited farm of 30 Android devices back into service with new automated tests in Python, pytest and Appium, plus performance telemetry — CPU, thermals and power — charted in a React intranet app. Also instrumented C++ render timing through the Android NDK.',
+          stats:[['Devices','30'],['Dashboard','React']],
+          lines:['30-device farm revived','python · pytest · appium','cpu · thermal · power telemetry','react intranet dashboard','c++ render timing · android ndk'],
+          tags:['Python','pytest','Appium','React','Android NDK','C++'],
+          img:'avakin-waterfall.jpg', cap:'Avakin Life'}),
+        I({name:'Mentoring', short:'MENTOR', blurb:'Line-managed and mentored a junior engineer.',
+          desc:'Line-managed and mentored a junior engineer — reviewing their cryptography work to guide technical direction, and helping build communication skills and confidence.',
+          stats:[['Reports','1']],
+          lines:['line management','cryptography code review','communication & confidence coaching'],
+          tags:['Mentoring','Line management','Code review']}),
+      ]
+    },
+
+    pharma: {
+      label:'Pharma', years:'2008–2021', core:'PHARMA', unit:'SYSTEMS', code:'SIM', verb:'simcyp --module ',
+      chapter:'Chapter 03 · Pharma & clinical science',
+      title:'Certara · Simcyp',
+      role:'Senior Software Engineer <span>· Sheffield · Nov 2008 – Nov 2021</span>',
+      desc:'Thirteen years on the Simcyp Simulator — a C++ engine with a C#/WPF front end that pharmaceutical companies and regulators use to run virtual clinical trials. Proud to have helped develop biologics features for oncology.',
+      quote:{text:'He is good at problem solving.', by:'Kairui (Kevin) Feng PhD', role:'now Staff Fellow at the FDA · Simcyp colleague'},
+      stats:[['Years','13'],['Data points per check','1M+'],['Pharma partners','13'],['QA team','0 → 5']],
+      items:[
+        I({name:'Simcyp Simulator', short:'SIMCYP', blurb:'Virtual clinical trials: C++ engine, C#/WPF front end, Excel outputs.',
+          desc:'Senior engineer on the Simcyp Simulator, used by pharma companies and regulators to run virtual clinical trials — PBPK model maintenance, WPF/MVVM features, C++ ODE solver work and Bayesian algorithms, working from scientific specifications and prototyping to resolve unclear requirements.',
+          stats:[['Domain','PBPK'],['UI','WPF / MVVM'],['Core','C++']],
+          lines:['pbpk model maintenance','wpf / mvvm features','c++ ode solver work','bayesian algorithms','spec → prototype → feature'],
+          tags:['C++','C#','WPF','MVVM','PBPK','Regulated software'],
+          img:'simcyp.jpg', cap:'Simcyp'}),
+        I({name:'Automated QA', short:'REGRESS', blurb:'Statistical comparison of 40+ sheets and 1M+ data points, every day.',
+          desc:'Built a tool that statistically compares workbooks of 40+ sheets and over a million data points against benchmark results. It became part of the gated build, reporting variances daily — saving the science team thousands of hours of manual regression testing.',
+          stats:[['Sheets','40+'],['Data points','1M+'],['Hours saved','1,000s']],
+          lines:['statistical workbook comparison','40+ sheets · 1m+ data points','gated build integration','daily variance reports'],
+          tags:['Automation','Statistics','Regression testing','CI']}),
+        I({name:'QA Function & Team', short:'QA', blurb:'Founded QA, hired testers, grew to five; developed managers.',
+          desc:'Started the QA function around the comparison tool, hired testers and grew the team to five across automation and manual testing — mentoring on communication, automation and strict standards of evidence. Line-managed reports and developed two into line managers.',
+          stats:[['Team','0 → 5'],['New managers','2']],
+          lines:['qa function founded','hired testers · grew to 5','standards of evidence','line management · 1-to-1s · coaching','two reports developed into line managers'],
+          tags:['QA strategy','Hiring','Line management','Mentoring']}),
+        I({name:'Azure Scale-out', short:'AZURE', blurb:'Workspaces split across waiting Azure VMs: ~10× on large simulations.',
+          desc:'Built a prototype scale-out system that split XML workspaces into payloads for waiting Azure virtual machines — near-linear scaling and about a 10× speed-up on large clinical-trial simulations.',
+          stats:[['Speed-up','~10×'],['Scaling','Near-linear']],
+          lines:['xml workspace partitioning','payloads → waiting azure vms','concurrent workload management','~10× on large simulations'],
+          tags:['Azure','VMs','Concurrency','Scale-out']}),
+        I({name:'Database Outputs', short:'DATA', blurb:'Multi-threaded outputs to Oracle, SQL Server and ODBC.',
+          desc:'Built multi-threaded database outputs for Oracle, SQL Server and ODBC — SQL, triggers and stored procedures — so simulation results could flow straight into customers’ data systems.',
+          stats:[['Targets','Oracle · SQL Server · ODBC']],
+          lines:['multi-threaded writers','oracle · sql server · odbc','triggers · stored procedures'],
+          tags:['SQL','Oracle','SQL Server','ODBC','Multi-threading']}),
+        I({name:'OrBiTo IMI', short:'ORBITO', blurb:'Anonymised data sharing for 13 pharma partners — led the build.',
+          desc:'Team-led the first version of an anonymised biopharmaceutics data-sharing and curation system for OrBiTo, an EU research project with 13 pharmaceutical partners — an Azure web app on SQL Server, C#/.NET, Entity Framework and knockout.js. Prototyped the input system with a clinical research lead in Finland and built a team of three developers. Published in CMPB 2017.',
+          stats:[['Partners','13'],['Team','3 devs'],['Paper','2017']],
+          lines:['azure web app · sql server','c#/.net · entity framework · knockout.js','prototyped with clinical lead in finland','built a team of three developers','published: comput methods programs biomed 2017'],
+          tags:['Azure','C#','Entity Framework','SQL Server','Anonymisation','EU IMI'],
+          links:[['PubMed',PUBMED]]}),
+        I({name:'ADC Reporting', short:'ADC', blurb:'All the reporting for antibody-drug conjugate modelling (oncology).',
+          desc:'Built all the reporting for antibody-drug conjugate (ADC) modelling — an oncology feature for novel biologics therapies — plus some of its WPF input screens.',
+          stats:[['Area','Oncology'],['Output','Reports']],
+          lines:['adc model outputs','plot generation','wpf input screens','biologics / oncology team'],
+          tags:['ADC','Oncology','WPF','Reporting'],
+          img:'pbpk-plots.jpg', cap:'PBPK plots · midazolam example (MDPI, open access)',
+          links:[['ADC primer','https://www.drugdiscoverynews.com/what-are-antibody-drug-conjugates-adcs-mechanism-pipeline-and-outlook-16778']]}),
+        I({name:'Global Health', short:'GLOBAL', blurb:'Gates Foundation dosing work and the MMV open PBPK repository.',
+          desc:'Supported Gates Foundation dosing work and the Medicines for Malaria Venture open PBPK repository — covering malaria, Zika and sleeping sickness.',
+          stats:[['Diseases','3+']],
+          lines:['gates foundation dosing','mmv open pbpk repository','malaria · zika · sleeping sickness'],
+          tags:['Global health','PBPK','Open science'],
+          img:'simcyp-mother-baby.jpg', cap:'Simcyp'}),
+        I({name:'COVID-19 Vaccine Model', short:'COVID', blurb:'Simcyp COVID-19 vaccine model — R&D 100 award, Oct 2021.',
+          desc:'The Simcyp COVID-19 Vaccine Model won an R&D 100 award in October 2021, predicting eight weeks between doses as optimal. Certara listed on Nasdaq (CERT) in December 2020.',
+          stats:[['Award','R&D 100'],['Optimal gap','8 wks'],['Nasdaq','Dec 2020']],
+          lines:['dec 2020 · certara lists on nasdaq (CERT)','oct 2021 · r&d 100 award','prediction: 8 weeks between doses'],
+          tags:['Award','Vaccines','Modelling'],
+          img:'certara.jpg', cap:'Certara',
+          links:[['Press release','https://www.certara.com/pressrelease/certaras-simcyp-covid-19-vaccine-model-wins-rd-100-award/']]}),
+        I({name:'Customer Training', short:'TRAIN', blurb:'Training for science teams across the US, Europe and APAC.',
+          desc:'Wrote training materials for new features and presented them over Webex to customers’ science teams in the US and Europe, and supported APAC clients directly.',
+          stats:[['Regions','US · EU · APAC']],
+          lines:['training material authoring','webex presentations · us + europe','apac customer support'],
+          tags:['Presentations','Customer relations','Training']}),
+      ]
+    },
+
+    security: {
+      label:'Security', years:'Earlier', core:'SECURITY', unit:'SYSTEMS', code:'SEC', verb:'cctv --system ',
+      chapter:'Chapter 04 · Security video',
+      title:'Synectics · CoVi',
+      role:'Senior Software &amp; Pre-Sales Support Engineer <span>· Sheffield · to 2008</span>',
+      desc:'City-scale digital video security: low-level C++ network and video code running on customers’ premises, recording hundreds of cameras with evidence-grade integrity for police forces, city centres, casinos, banks and critical industry — with travel to gather requirements, train users and support them on site.',
+      stats:[['Cameras','500'],['Tape archive','120 TB'],['Bid-linked revenue','~£20M']],
+      items:[
+        I({name:'Ring of Steel', short:'RING', blurb:'City of London Police surveillance — used after 7 July 2005.',
+          desc:'Digital video recording for the City of London Police “Ring of Steel”, whose footage was used in the investigation following the 7 July 2005 London bombings.',
+          stats:[['Client','City of London Police']],
+          lines:['city of london police','city-wide camera network','footage used after 7/7 2005'],
+          tags:['CCTV','Policing'],
+          links:[['BBC News','http://news.bbc.co.uk/1/hi/4062023.stm']]}),
+        I({name:'Video Capture', short:'CAPTURE', blurb:'500 MPEG-2 cameras recorded to 120 TB of tape.',
+          desc:'Recording 500 cameras of MPEG-2 video to 120 TB of tape — packet capture with WinPcap, MPEG-2 demultiplexing, motion metadata and motion-detection processing, in low-level C++ running on customer sites.',
+          stats:[['Cameras','500'],['Archive','120 TB']],
+          lines:['winpcap packet capture','mpeg-2 demux','motion detection + metadata','tape archive: 120 tb'],
+          tags:['C++','MPEG-2','WinPcap','TCP/IP','UDP'],
+          img:'synectics.jpg', cap:'Synectics'}),
+        I({name:'Operator Software', short:'MFC', blurb:'Full MFC UI with MPEG-2 decoding and fast visual search.',
+          desc:'Wrote a full MFC-based operator UI with MPEG-2 decoding and fast visual search of video assets, plus basic PHP monitoring websites and RS-232/485 serial integration with site equipment.',
+          stats:[['UI','MFC / C++'],['Search','Visual']],
+          lines:['mfc operator ui','mpeg-2 decoding','fast visual search of video assets','php monitoring sites','rs-232 / rs-485 serial'],
+          tags:['C++','MFC','MPEG-2','PHP','Serial']}),
+        I({name:'Evidence Integrity', short:'EVIDENCE', blurb:'Checksummed chain of evidence so footage stands up in court.',
+          desc:'Checksum analytics and cryptographic hashing to meet chain-of-evidence requirements, alarm integration, and training for first responders.',
+          stats:[['Evidence','Hashed']],
+          lines:['checksum analytics','chain-of-evidence compliance','alarm integration','first-responder training'],
+          tags:['Cryptography','Evidence','Training']}),
+        I({name:'City & Industry Sites', short:'SITES', blurb:'Manchester city centre, casinos and Rolls-Royce.',
+          desc:'Deployments beyond London: Manchester city centre security programme, casinos, and Rolls-Royce.',
+          stats:[['Sectors','City · Casino · Industry']],
+          lines:['manchester city centre','casinos','rolls-royce'],
+          tags:['CCTV','Deployment']}),
+        I({name:'Doncaster Case', short:'CASE', blurb:'2003 kidnapping case — 40 cameras reviewed in 3 days.',
+          desc:'Supported Doncaster CID on a 2003 kidnapping case, working through footage from 40 cameras over three days.',
+          stats:[['Cameras','40'],['Days','3']],
+          lines:['2003 · doncaster cid','40 cameras reviewed','3 days'],
+          tags:['Forensics','Policing']}),
+        I({name:'Pre-Sales', short:'BIDS', blurb:'Bids linked to an estimated £20M over two years.',
+          desc:'Pre-sales engineering and solution design on bids estimated at around £20M of revenue over two years, with travel to gather requirements and support customers on site.',
+          stats:[['Revenue','~£20M'],['Period','2 yrs']],
+          lines:['technical bid support','solution design','on-site requirements & support','~£20m over two years'],
+          tags:['Pre-sales','Solution design','Customer relations']}),
+        I({name:'CoVi Technologies', short:'COVI', blurb:'HD IP video for Lloyds TSB, Dyson and Morrisons. 2006–2008.',
+          desc:'Senior Software & Pre-Sales Support Engineer at CoVi Technologies (2006–2008), delivering HD IP video for customers including Lloyds TSB, Dyson and Morrisons.',
+          stats:[['Years','2006–08'],['Video','HD IP']],
+          lines:['hd ip video','lloyds tsb','dyson (wiltshire)','morrisons'],
+          tags:['IP video','Banking','Pre-sales']}),
+      ]
+    },
+
+    labs: {
+      label:'Labs', years:'Always', core:'LABS', unit:'PROJECTS', code:'LAB', verb:'git clone pahayward/',
+      chapter:'Chapter 05 · Labs',
+      title:'Labs',
+      role:'Side projects <span>· MCP servers · AI tooling · just for fun</span>',
+      desc:'Things built to learn, to scratch an itch, or just for fun — many of them Model Context Protocol servers and AI tooling built with Claude Code.',
+      stats:[['Projects','12'],['MCP servers','5'],['UK companies indexed','5.7M']],
+      items:[
+        I({name:'MoleculeExplore', short:'MOLECULE', blurb:'Unity streamed over WebRTC with NVENC — 70 ms median at 60 fps.',
+          desc:'A Unity molecule explorer streamed to the browser over WebRTC with NVENC hardware encoding — median 70 ms latency at 1280×720, 60 fps.',
+          stats:[['Latency','70 ms'],['Frame rate','60 fps'],['Res','1280×720']],
+          lines:['unity scene','nvenc hardware encode','webrtc stream','built with unity mcp + claude code'],
+          tags:['Unity','C#','WebRTC','NVENC','Unity MCP','Claude Code'],
+          img:'moleculeexplore.jpg', cap:'MoleculeExplore', links:[['GitHub',GH + '/MoleculeExplore']]}),
+        I({name:'CVApp', short:'CVAPP', blurb:'RAG-powered, Claude-driven CV tailoring for recruiters.',
+          desc:'A retrieval-augmented CV generator that tailors a CV to a recruiter’s brief, built with Python, MCP and Claude.',
+          stats:[['Approach','RAG'],['Model','Claude']],
+          lines:['career data → retrieval index','recruiter brief → query','claude drafts tailored cv'],
+          tags:['Python','MCP','RAG','Claude'],
+          img:'cvapp.png', cap:'CVApp', links:[['Live app',CV]]}),
+        I({name:'Companies House MCP', short:'CH-MCP', blurb:'Trigram search over ~5.7M UK companies via MCP.',
+          desc:'An MCP server giving AI assistants fast search over roughly 5.7 million UK companies, using SQLite FTS5 trigram indexing.',
+          stats:[['Companies','~5.7M'],['Index','FTS5']],
+          lines:['companies house bulk data','sqlite fts5 trigram index','mcp tool interface'],
+          tags:['MCP','Python','SQLite','FTS5'],
+          img:'companieshousemcp.svg', cap:'Companies House MCP', links:[['GitHub',GH + '/CompaniesHouseMCP']]}),
+        I({name:'Co-Research', short:'CO-RES', blurb:'5.6M UK companies on a map.',
+          desc:'A research tool plotting 5.6 million UK companies on an OpenStreetMap map.',
+          stats:[['Companies','5.6M']],
+          lines:['companies house data','geocoding','openstreetmap rendering'],
+          tags:['Companies House','Maps','OpenStreetMap','Research'],
+          img:'co-research.jpg', cap:'Co-Research'}),
+        I({name:'VsNavMcp', short:'VSNAV', blurb:'Drive Visual Studio from an AI assistant via EnvDTE COM.',
+          desc:'An MCP server that lets an AI assistant navigate and control Visual Studio through the EnvDTE COM automation interface.',
+          stats:[['Interface','EnvDTE COM']],
+          lines:['mcp server in c#','envdte com automation','goto file / line from chat'],
+          tags:['MCP','C#','Visual Studio','COM'],
+          img:'vsnavmcp.jpg', cap:'VsNavMcp', links:[['GitHub',GH + '/VsNavMCP']]}),
+        I({name:'TriageBay', short:'TRIAGE', blurb:'Garage booking with a local LLM and guardrails — 70 tests.',
+          desc:'A garage booking assistant on a local LLM via LM Studio, wrapped in guardrails and covered by 70 unit tests.',
+          stats:[['Unit tests','70'],['LLM','Local']],
+          lines:['lm studio local model','guardrail layer','booking workflow','70 unit tests'],
+          tags:['C#','.NET','LM Studio','Local LLM','Guardrails'],
+          img:'tb-screenshot3.png', cap:'TriageBay', links:[['GitHub',GH + '/GarageTriageBay']]}),
+        I({name:'SecDash', short:'SECDASH', blurb:'Debian security dashboard with a score out of 100.',
+          desc:'A security posture dashboard for Debian hosts, scoring each out of 100 (the example shown scores 41) across TLS, certificates and configuration.',
+          stats:[['Example score','41 / 100']],
+          lines:['host scan','tls / x.509 checks','score out of 100'],
+          tags:['Python','Debian','Security','TLS / X.509'],
+          img:'secdash.jpg', cap:'SecDash'}),
+        I({name:'ReelWords', short:'REELS', blurb:'Slot-reel word game on a 163,000-word trie.',
+          desc:'Just for fun: a slot-reel word game backed by a 163,000-word trie, served from a .NET 10 minimal API in Docker.',
+          stats:[['Words','163,000']],
+          lines:['trie of 163k words','.net 10 minimal api','docker'],
+          tags:['C#','.NET 10','Minimal API','Docker'],
+          img:'reelwords.png', cap:'ReelWords', links:[['GitHub',GH + '/reelwords']]}),
+        I({name:'AdvertMCP', short:'ADVERT', blurb:'An MCP server for building adverts.',
+          desc:'An MCP server exposing advert-building tools — including image generation — to LLMs.',
+          stats:[['Type','MCP server']],
+          lines:['llm tool interface','image generation','advert composition'],
+          tags:['MCP','LLM tools','Advertising','Image generation'],
+          img:'advertmcp.svg', cap:'AdvertMCP'}),
+        I({name:'LogoMCP', short:'LOGO', blurb:'Find company logos with headless Chrome.',
+          desc:'An MCP server that finds company logos using Puppeteer and headless Chrome.',
+          stats:[['Type','MCP server']],
+          lines:['puppeteer','headless chrome','logo discovery'],
+          tags:['MCP','Puppeteer','Headless Chrome','Branding'],
+          img:'logomcp.svg', cap:'LogoMCP'}),
+        I({name:'Caffeine PK Explorer', short:'CAFFEINE', blurb:'A JavaScript pharmacokinetics sandbox. Not published yet.',
+          desc:'Just for fun: a JavaScript and Canvas sandbox for exploring caffeine pharmacokinetics — a nod to the Simcyp years. Not published yet.',
+          stats:[['Status','Unpublished']],
+          lines:['pk model in javascript','canvas plotting','interactive dosing'],
+          tags:['JavaScript','PK modelling','Canvas'],
+          img:'pkexplorer.png', cap:'Caffeine PK explorer'}),
+        I({name:'flutterTrain', short:'FLUTTER', blurb:'Offline Android course app with on-device Python and Go.',
+          desc:'An offline Android course app running Python and Go on-device. Private repository.',
+          stats:[['Repo','Private']],
+          lines:['flutter ui','chaquopy python','gomobile','sqlite offline store'],
+          tags:['Flutter','Dart','Chaquopy','Gomobile','SQLite'],
+          img:'fluttertrain.jpg', cap:'flutterTrain'}),
+      ]
+    },
+  };
+  const ORDER = Object.keys(SECTIONS);
+
+  // ================= STATE =================
+  const TAU = Math.PI * 2;
+  const $ = s => document.querySelector(s);
+  const stage = $('#stage'), svg = $('#links'), core = $('#core');
+  const coreSub = $('#coreSub'), coreTitle = $('#coreTitle');
+  const pbody = $('#pbody'), dataPanel = $('.data');
+  const SVGNS = 'http://www.w3.org/2000/svg';
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const FX = { bloom:{k:110,c:20}, elastic:{k:320,c:11}, scan:{k:520,c:46} };
+
+  let fx = 'bloom', orbitOn = !reduced;
+  let section = null, N = 8, selected = -1, hovered = -1, collapsing = false, first = true;
+  let nodes = [], dims = {};
+  const rotS = {rot:0, rotV:0};
+  const coreState = {v:1, vV:0};
+  const sec = () => SECTIONS[section];
+  const slug = s => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const pad = n => String(n).padStart(2, '0');
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const MAX_N = 12, DEFAULT_N = 10;
+
+  // ================= SVG scaffolding =================
+  const mk = (tag, cls, attrs = {}) => { const e = document.createElementNS(SVGNS, tag); e.setAttribute('class', cls); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
+  const orbitEl = mk('circle', 'orbit'), orbit2El = mk('circle', 'orbit2');
+  const beam = mk('line', 'beam'), port = mk('circle', 'port', {r:4}), beamPulse = mk('circle', 'beam-pulse', {r:2.2});
+  svg.append(orbit2El, orbitEl, beam, port, beamPulse);
+
+  // ================= text scramble =================
+  const GLYPHS = '▓▒░<>/\\|_=+*#%01ΔΣλ';
+  function scramble(el, text, dur = 420) {
+    cancelAnimationFrame(el._raf);
+    const start = performance.now();
+    const step = now => {
+      const p = Math.min(1, (now - start) / dur);
+      const n = Math.floor(p * text.length);
+      let s = text.slice(0, n);
+      for (let i = n; i < text.length; i++) s += text[i] === ' ' ? ' ' : GLYPHS[Math.random() * GLYPHS.length | 0];
+      el.textContent = s;
+      if (p < 1) el._raf = requestAnimationFrame(step);
+    };
+    el._raf = requestAnimationFrame(step);
+  }
+
+  // ================= nav =================
+  function renderNav(active) {
+    $('#nav').innerHTML = ORDER.map(k =>
+      `<button data-sec="${k}" aria-current="${k === active}"><small>${SECTIONS[k].years}</small>${SECTIONS[k].label}</button>`).join('');
+    $('#nav').querySelectorAll('button').forEach(b => b.addEventListener('click', () => navigate(b.dataset.sec, -1)));
+  }
+
+  // ================= nodes =================
+  function build(spawn) {
+    nodes.forEach(n => { n.el.remove(); n.line.remove(); n.pulse.remove(); });
+    nodes = [];
+    const s = sec();
+    for (let i = 0; i < N; i++) {
+      const t = s.items[i], code = pad(i + 1);
+      const el = document.createElement('div');
+      el.className = 'node'; el.tabIndex = 0;
+      el.setAttribute('role', 'button'); el.setAttribute('aria-label', t.name);
+      el.innerHTML = `
+        <div class="disc">
+          <span class="ripple"></span><span class="ripple"></span>
+          <div class="sweep"></div>
+          <div class="n-idle"><span>${code}</span></div>
+          <div class="n-open">
+            <div class="n-tag">${s.code}_${code}</div>
+            <div class="n-title">${esc(t.name)}</div>
+            <div class="n-blurb">${esc(t.blurb)}</div>
+            <div class="n-cta">VIEW DATA <span>▸</span></div>
+          </div>
+        </div>
+        <div class="n-label">${esc(t.short)}</div>`;
+      stage.appendChild(el);
+      const line = mk('line', 'link'), pulse = mk('circle', 'pulse', {r:2.5});
+      svg.insertBefore(pulse, beam); svg.insertBefore(line, pulse);
+      const n = {
+        i, el, line, pulse, t, code,
+        disc: el.querySelector('.disc'), label: el.querySelector('.n-label'),
+        title: el.querySelector('.n-title'), blurb: el.querySelector('.n-blurb'),
+        size: spawn ? 0 : dims.small, sizeV: 0, push: 0, pushV: 0,
+        r: spawn ? 0 : dims.R, rV: 0, delay: spawn ? i * 0.045 : 0, x: 0, y: 0,
+      };
+      el.addEventListener('mouseenter', () => setHover(i));
+      el.addEventListener('mouseleave', () => setHover(-1));
+      el.addEventListener('focus', () => setHover(i));
+      el.addEventListener('blur', () => setHover(-1));
+      el.addEventListener('click', () => navigate(section, i));
+      el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); navigate(section, i); } });
+      nodes.push(n);
+    }
+    $('#count').textContent = N;
+  }
+
+  function setCoreSub(text) {
+    const s = sec();
+    const def = selected >= 0 ? '◉ ' + s.items[selected].short : `${pad(N)} ${s.unit} · ONLINE`;
+    scramble(coreSub, text || def, 360);
+  }
+
+  function setHover(i) {
+    if (collapsing || hovered === i) return;
+    if (hovered >= 0) nodes[hovered]?.el.classList.remove('active');
+    hovered = i;
+    nodes.forEach(n => { n.line.classList.toggle('on', n.i === i); n.pulse.classList.toggle('on', n.i === i); });
+    document.body.classList.toggle('has-hover', i >= 0);
+    pbody.querySelectorAll('.mrow').forEach(r => r.classList.toggle('hot', +r.dataset.i === i));
+    if (i >= 0 && nodes[i]) {
+      const n = nodes[i];
+      n.el.classList.add('active');
+      scramble(n.title, n.t.name, fx === 'scan' ? 600 : 380);
+      if (fx === 'scan') scramble(n.blurb, n.t.blurb, 900);
+      setCoreSub('→ ' + n.t.short);
+    } else setCoreSub();
+  }
+
+  // ================= routing =================
+  function navigate(s, idx) {
+    const items = SECTIONS[s].items;
+    const h = '#/' + s + (idx >= 0 ? '/' + slug(items[idx].name) : '');
+    try { if (location.hash !== h) history.pushState(null, '', h); } catch (e) { /* e.g. data: URLs */ }
+    go(s, idx);
+  }
+  function navigateHash(h) {
+    const parts = h.replace(/^#\/?/, '').split('/');
+    const s = SECTIONS[parts[0]] ? parts[0] : 'profile';
+    const idx = parts[1] ? SECTIONS[s].items.findIndex(t => slug(t.name) === parts[1]) : -1;
+    navigate(s, idx);
+  }
+  function go(s, idx) {
+    if (s !== section) switchSection(s, idx); else select(idx);
+  }
+  function route() {
+    const parts = location.hash.replace(/^#\/?/, '').split('/');
+    const s = SECTIONS[parts[0]] ? parts[0] : 'profile';
+    const idx = parts[1] ? SECTIONS[s].items.findIndex(t => slug(t.name) === parts[1]) : -1;
+    go(s, idx);
+  }
+  addEventListener('popstate', route);
+  addEventListener('hashchange', route);
+
+  function switchSection(s, idx) {
+    const apply = () => {
+      section = s;
+      N = Math.min(DEFAULT_N, sec().items.length);
+      if (idx >= N) N = idx + 1;
+      selected = -1; hovered = -1;
+      document.body.classList.remove('has-hover');
+      collapsing = false;
+      build(true);
+      scramble(coreTitle, sec().core, 700);
+      scramble($('#coreKicker'), '// ' + sec().years.toUpperCase(), 500);
+      $('#consolePath').textContent = '// ' + sec().label.toUpperCase();
+      select(idx, true);
+    };
+    renderNav(s);
+    if (first) { first = false; apply(); return; }
+    setHover(-1);
+    collapsing = true;
+    selected = -1;
+    nodes.forEach(n => n.el.classList.remove('selected'));
+    setTimeout(apply, 420);
+  }
+
+  function select(idx, force) {
+    // an item outside the ring (deep link, hero button) brings the ring up to include it
+    if (idx >= N && idx < Math.min(MAX_N, sec().items.length)) { N = idx + 1; build(false); }
+    if (idx >= N) idx = -1;
+    if (idx === selected && !force) return;
+    selected = idx;
+    nodes.forEach(n => {
+      n.el.classList.toggle('selected', n.i === idx);
+      n.line.classList.toggle('sel', n.i === idx);
+    });
+    const s = sec();
+    const item = idx >= 0 ? s.items[idx] : null;
+    $('#crumb').textContent = item ? `${s.label} / ${s.code}_${pad(idx + 1)}` : `${s.label} / Overview`;
+    const st = $('#dataState');
+    st.className = 'pill' + (item ? '' : ' idle');
+    st.innerHTML = `<span class="dot"></span>${item ? 'LINKED' : 'OVERVIEW'}`;
+    $('#route').textContent = `~/${section}${item ? '/' + slug(item.name) : ''}`;
+    document.title = (item ? item.name + ' · ' : s.hero ? '' : s.title + ' · ') + 'Phil Hayward — Portfolio';
+    setCoreSub();
+    renderPanel();
+  }
+
+  // ================= data panel =================
+  let panelToken = 0, sig = null, sigSeed = 0;
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const statsHTML = stats => stats && stats.length ? `<div class="stats">${stats.map(([k, v]) =>
+    `<div class="stat"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div></div>`).join('')}</div>` : '';
+  const quoteHTML = q => q ? `<blockquote class="quote">“${esc(q.text)}”<cite>${esc(q.by)} · ${esc(q.role)}</cite></blockquote>` : '';
+  const isExt = u => /^(https?:|mailto:)/.test(u);
+  const linkBtn = ([label, url], primary) => isExt(url)
+    ? `<a class="btn${primary ? '' : ' ghost'}" href="${esc(url)}" ${url.startsWith('mailto:') ? '' : 'target="_blank" rel="noopener"'}>${esc(label)} <span>↗</span></a>`
+    : `<a class="btn${primary ? '' : ' ghost'}" href="${esc(url)}" data-route="${esc(url)}">${esc(label)} <span>▸</span></a>`;
+
+  function overviewHTML() {
+    const s = sec();
+    return `
+      <div class="kicker">${s.hero ? 'Portfolio · Senior Full Stack Developer' : esc(s.chapter) + ' · ' + esc(s.years)}</div>
+      <h1>${esc(s.title)}</h1>
+      <div class="role">${s.role}</div>
+      ${s.tagline ? `<div class="tagline">${esc(s.tagline)}</div>` : ''}
+      <p class="lead">${esc(s.desc)}</p>
+      ${quoteHTML(s.quote)}
+      ${statsHTML(s.stats)}
+      ${s.actions ? `<div class="actions">${s.actions.map(a => linkBtn(a, a[2])).join('')}</div>` : ''}
+      <div class="subh"><span>${s.unit} in orbit</span><b>${pad(N)} / ${pad(s.items.length)}</b></div>
+      <ul class="mlist">${s.items.slice(0, N).map((t, i) => `
+        <li class="mrow" data-i="${i}" tabindex="0">
+          <span class="c">${s.code}_${pad(i + 1)}</span>
+          <span class="n">${esc(t.name)}<small>${esc(t.blurb)}</small></span>
+          <span class="l">${esc((t.tags && t.tags[0]) || '')}</span>
+          <span class="a">▸</span>
+        </li>`).join('')}</ul>`;
+  }
+
+  function detailHTML(i) {
+    const s = sec(), t = s.items[i];
+    const prev = (i - 1 + N) % N, next = (i + 1) % N;
+    return `
+      <div class="kicker">${s.code}_${pad(i + 1)} · ${esc(s.hero ? s.label : s.title)}</div>
+      <h1>${esc(t.name)}</h1>
+      <p class="lead">${esc(t.desc)}</p>
+      ${quoteHTML(t.quote)}
+      ${statsHTML(t.stats)}
+      ${t.links ? `<div class="actions">${t.links.map((l, k) => linkBtn(l, k === 0)).join('')}</div>` : ''}
+      ${t.img ? `<figure class="shot"><img src="${IMG + t.img}" alt="${esc(t.cap || t.name)}" loading="lazy"><figcaption><span>${esc(t.cap || t.name)}</span><a href="${IMG + t.img}" target="_blank" rel="noopener">Enlarge ↗</a></figcaption></figure>` : ''}
+      <div class="subh"><span>${slug(t.short)}.log</span><b>stream</b></div>
+      <div class="term" id="term"></div>
+      ${t.img ? '' : `<div class="subh"><span>Signal</span><b id="sigv">--</b></div><canvas class="sig" id="sig"></canvas>`}
+      ${t.tags ? `<div class="subh"><span>Stack</span><b>${pad(t.tags.length)}</b></div><div class="tags">${t.tags.map(g => `<span>${esc(g)}</span>`).join('')}</div>` : ''}
+      <div class="dnav">
+        <button data-go="${prev}">◂ Prev<span>${esc(s.items[prev].name)}</span></button>
+        <button data-go="${next}">Next ▸<span>${esc(s.items[next].name)}</span></button>
+      </div>`;
+  }
+
+  function renderPanel() {
+    const token = ++panelToken;
+    pbody.classList.add('out');
+    pbody.classList.remove('in');
+    dataPanel.classList.remove('wiping'); void dataPanel.offsetWidth; dataPanel.classList.add('wiping');
+    setTimeout(() => {
+      if (token !== panelToken) return;
+      const idx = selected;
+      pbody.innerHTML = idx >= 0 ? detailHTML(idx) : overviewHTML();
+      pbody.scrollTop = 0;
+      [...pbody.children].forEach((c, k) => c.style.setProperty('--d', k));
+      pbody.classList.remove('out');
+      void pbody.offsetWidth;
+      pbody.classList.add('in');
+
+      pbody.querySelectorAll('.mrow').forEach(r => {
+        const i = +r.dataset.i;
+        r.addEventListener('mouseenter', () => setHover(i));
+        r.addEventListener('mouseleave', () => setHover(-1));
+        r.addEventListener('click', () => navigate(section, i));
+        r.addEventListener('keydown', e => { if (e.key === 'Enter') navigate(section, i); });
+      });
+      pbody.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => navigate(section, +b.dataset.go)));
+      pbody.querySelectorAll('[data-route]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); navigateHash(a.dataset.route); }));
+      pbody.querySelectorAll('.shot img').forEach(img => img.addEventListener('error', () => img.closest('.shot').classList.add('missing')));
+
+      sig = pbody.querySelector('#sig'); sigSeed = idx + ORDER.indexOf(section) * 17;
+      if (idx >= 0) {
+        const t = sec().items[idx];
+        typeLines(pbody.querySelector('#term'), [`${sec().verb}${slug(t.short)}`, ...t.lines.map((l, k, a) => (k === a.length - 1 ? '└─ ' : '├─ ') + l)], token);
+      }
+    }, 170);
+  }
+
+  async function typeLines(el, lines, token) {
+    await sleep(380);
+    for (const l of lines) {
+      if (token !== panelToken) return;
+      const row = document.createElement('div'); row.className = 'tl'; el.appendChild(row);
+      for (let c = 0; c <= l.length; c += 3) {
+        if (token !== panelToken) return;
+        row.textContent = l.slice(0, c);
+        await sleep(8);
+      }
+      row.textContent = l;
+      await sleep(40);
+    }
+    if (token === panelToken) {
+      const row = document.createElement('div'); row.className = 'tl'; row.innerHTML = 'ready <span class="cur"></span>';
+      el.appendChild(row);
+    }
+  }
+
+  function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function drawSig(now) {
+    if (!sig || !sig.isConnected) return;
+    const dpr = Math.min(2, devicePixelRatio || 1), w = sig.clientWidth, h = sig.clientHeight;
+    if (!w) return;
+    if (sig.width !== Math.round(w * dpr)) { sig.width = Math.round(w * dpr); sig.height = Math.round(h * dpr); }
+    const c = sig.getContext('2d');
+    c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    c.clearRect(0, 0, w, h);
+    c.strokeStyle = 'rgba(95,243,255,.06)'; c.lineWidth = 1;
+    for (let x = 0; x < w; x += 24) { c.beginPath(); c.moveTo(x + .5, 0); c.lineTo(x + .5, h); c.stroke(); }
+    const r = rng(sigSeed + 1);
+    const waves = [0, 1, 2].map(() => ({f: .01 + r() * .03, a: 5 + r() * 12, s: .6 + r() * 1.6, p: r() * TAU}));
+    const t = now / 1000;
+    let lastY = 0;
+    [[1, 'rgba(95,243,255,.95)', 1.5], [.55, 'rgba(169,139,255,.55)', 1]].forEach(([amp, col, lw], k) => {
+      c.beginPath(); c.strokeStyle = col; c.lineWidth = lw;
+      for (let x = 0; x <= w; x += 2) {
+        let y = h / 2;
+        waves.forEach((wv, j) => y += Math.sin(x * wv.f * (1 + k * .4) + t * wv.s + wv.p + j) * wv.a * amp);
+        x ? c.lineTo(x, y) : c.moveTo(x, y);
+        if (k === 0) lastY = y;
+      }
+      c.stroke();
+    });
+    c.fillStyle = '#fff'; c.beginPath(); c.arc(w - 2, lastY, 2.5, 0, TAU); c.fill();
+    const v = document.getElementById('sigv');
+    if (v && (now | 0) % 6 === 0) v.textContent = ((h / 2 - lastY) / 10).toFixed(3) + ' µ';
+  }
+
+  // ================= layout & physics =================
+  function layout() {
+    const w = stage.clientWidth, h = stage.clientHeight;
+    const cx = w / 2, cy = h / 2;
+    const m = Math.min(w, h) - 24;
+    const C = Math.min(300, Math.max(120, m * 0.34));
+    const small = Math.min(72, Math.max(38, m * 0.095));
+    const R = Math.max(C / 2 + small / 2 + 36, m * 0.36);
+    const room = m / 2 - 6 - (C * 0.78) / 2 - 16;
+    const big = Math.max(small * 1.6, Math.min(290, room));
+    const bigR = Math.max(R, (C * 0.78) / 2 + 16 + big / 2);
+    dims = {w, h, cx, cy, C, small, big, R, bigR};
+    stage.classList.toggle('compact', big < 200);
+    stage.style.setProperty('--big', big + 'px');
+    svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+    for (const [el, r] of [[orbitEl, R], [orbit2El, R + small * 0.8]]) { el.setAttribute('cx', cx); el.setAttribute('cy', cy); el.setAttribute('r', r); }
+  }
+  function spring(o, key, target, dt, k, c) {
+    const vk = key + 'V', steps = Math.ceil(dt * 240), h = dt / steps;
+    for (let s = 0; s < steps; s++) { o[vk] += (k * (target - o[key]) - c * o[vk]) * h; o[key] += o[vk] * h; }
+  }
+  const wrapAngle = a => Math.atan2(Math.sin(a), Math.cos(a));
+
+  let last = performance.now(), fpsT = 0, fpsN = 0;
+  function frame(now) {
+    const dt = Math.min(0.05, (now - last) / 1000 || 0.016); last = now;
+    fpsT += dt; fpsN++; if (fpsT > 0.5) { $('#fps').textContent = Math.round(fpsN / fpsT) + ' FPS'; fpsT = 0; fpsN = 0; }
+    const {w, cx, cy, C, small, big, R, bigR} = dims;
+    const {k, c} = FX[fx];
+    const step = TAU / Math.max(1, N);
+    // shrink resting nodes a little when the ring is crowded
+    const crowd = N > 8 ? 8 / N : 1;
+
+    if (selected >= 0 && !collapsing) {
+      const desired = Math.PI / 2 - selected * step;
+      spring(rotS, 'rot', rotS.rot + wrapAngle(desired - rotS.rot), dt, 50, 14);
+    } else {
+      rotS.rotV = 0;
+      if (orbitOn && hovered < 0) rotS.rot += dt * 0.05;
+    }
+
+    spring(coreState, 'v', collapsing ? 0.9 : hovered >= 0 ? 0.78 : 1, dt, k * 0.8, c);
+    const cs = C * coreState.v;
+    core.style.width = core.style.height = cs + 'px';
+    core.style.transform = `translate(${cx - cs / 2}px,${cy - cs / 2}px)`;
+
+    for (const n of nodes) {
+      let tSize = 0, tR = 0, tPush = 0;
+      if (n.delay > 0) n.delay -= dt;
+      else if (!collapsing) {
+        if (hovered >= 0 && n.i !== hovered) {
+          const d = wrapAngle((n.i - hovered) * step);
+          tPush = Math.sign(d) * Math.min(0.42, (big / bigR) * 0.55) * Math.max(0, 1 - Math.abs(d) / Math.PI);
+        }
+        const rest = small * crowd;
+        tSize = n.i === hovered ? big : n.i === selected ? rest * 1.25 : hovered >= 0 ? rest * 0.82 : rest;
+        tR = n.i === hovered ? bigR : R;
+      }
+      spring(n, 'size', tSize, dt, k, c);
+      spring(n, 'push', tPush, dt, k * 0.6, c * 0.9);
+      spring(n, 'r', tR, dt, k, c);
+
+      const a = rotS.rot + n.i * step - Math.PI / 2 + n.push;
+      const ca = Math.cos(a), sa = Math.sin(a);
+      n.x = cx + ca * n.r; n.y = cy + sa * n.r;
+      const s = Math.max(0, n.size);
+      n.el.style.transform = `translate(${n.x}px,${n.y}px)`;
+      n.el.style.zIndex = n.i === hovered ? 3 : 1;
+      n.disc.style.visibility = s < 1 ? 'hidden' : '';
+      n.disc.style.width = n.disc.style.height = s + 'px';
+      n.disc.style.left = n.disc.style.top = (-s / 2) + 'px';
+      const lr = s / 2 + 13;
+      n.label.style.visibility = n.r > R * 0.85 ? '' : 'hidden';
+      n.label.style.transform = `translate(${ca * lr}px,${sa * lr}px) translate(${ca < -0.3 ? '-100%' : ca > 0.3 ? '0' : '-50%'},-50%)`;
+
+      const r0 = cs / 2 + 4, r1 = Math.max(r0, n.r - s / 2 - 4);
+      const x0 = cx + ca * r0, y0 = cy + sa * r0, x1 = cx + ca * r1, y1 = cy + sa * r1;
+      n.line.setAttribute('x1', x0); n.line.setAttribute('y1', y0);
+      n.line.setAttribute('x2', x1); n.line.setAttribute('y2', y1);
+      if (n.i === hovered) {
+        const p = (now / 900) % 1;
+        n.pulse.setAttribute('cx', x0 + (x1 - x0) * p); n.pulse.setAttribute('cy', y0 + (y1 - y0) * p);
+      }
+    }
+
+    const sn = selected >= 0 && !collapsing ? nodes[selected] : null;
+    const showBeam = !!sn && hovered !== selected && Math.abs(wrapAngle(rotS.rot + selected * step - Math.PI / 2)) < 0.25;
+    [beam, port, beamPulse].forEach(e => e.classList.toggle('on', showBeam));
+    if (sn) {
+      const bx = sn.x + Math.max(0, sn.size) / 2 + 4;
+      beam.setAttribute('x1', bx); beam.setAttribute('y1', sn.y); beam.setAttribute('x2', w); beam.setAttribute('y2', sn.y);
+      port.setAttribute('cx', w - 4); port.setAttribute('cy', sn.y);
+      const p = (now / 1100) % 1;
+      beamPulse.setAttribute('cx', bx + (w - bx) * p); beamPulse.setAttribute('cy', sn.y);
+    }
+
+    drawBg(now);
+    drawSig(now);
+    requestAnimationFrame(frame);
+  }
+
+  // ================= background =================
+  const bg = $('#bg'), ctx = bg.getContext('2d');
+  const mouse = {x: -9999, y: -9999};
+  function sizeBg() {
+    const dpr = Math.min(2, devicePixelRatio || 1);
+    bg.width = innerWidth * dpr; bg.height = innerHeight * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  function drawBg(now) {
+    const w = innerWidth, h = innerHeight, g = 28;
+    ctx.clearRect(0, 0, w, h);
+    const ox = (now * 0.004) % g;
+    let fx_ = -9999, fy_ = -9999;
+    const focus = hovered >= 0 ? nodes[hovered] : selected >= 0 ? nodes[selected] : null;
+    if (focus) { const r = stage.getBoundingClientRect(); fx_ = r.left + focus.x; fy_ = r.top + focus.y; }
+    for (let x = -g + ox; x < w + g; x += g) {
+      for (let y = 0; y < h + g; y += g) {
+        const a = 0.06 + Math.max(0, 1 - Math.hypot(x - mouse.x, y - mouse.y) / 220) * 0.45
+                       + Math.max(0, 1 - Math.hypot(x - fx_, y - fy_) / 240) * 0.3;
+        ctx.fillStyle = `rgba(95,243,255,${a})`;
+        ctx.fillRect(x, y, 1.2, 1.2);
+      }
+    }
+  }
+  addEventListener('pointermove', e => {
+    mouse.x = e.clientX; mouse.y = e.clientY;
+    $('#coords').textContent = `X ${String(e.clientX).padStart(4, '0')} · Y ${String(e.clientY).padStart(4, '0')}`;
+  });
+
+  // ================= controls & keys =================
+  document.querySelectorAll('button[data-fx]').forEach(b => b.addEventListener('click', () => {
+    fx = b.dataset.fx; document.body.dataset.fx = fx;
+    document.querySelectorAll('button[data-fx]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  }));
+  $('#orbitBtn').addEventListener('click', e => {
+    orbitOn = !orbitOn;
+    e.currentTarget.setAttribute('aria-pressed', orbitOn);
+    e.currentTarget.textContent = orbitOn ? 'On' : 'Off';
+  });
+  function setN(n) {
+    n = Math.max(3, Math.min(sec().items.length, MAX_N, n));
+    if (n === N || collapsing) return;
+    N = n; hovered = -1; document.body.classList.remove('has-hover');
+    build(false);
+    if (selected >= N) navigate(section, -1);
+    else select(selected, true);
+  }
+  $('#minus').addEventListener('click', () => setN(N - 1));
+  $('#plus').addEventListener('click', () => setN(N + 1));
+  core.addEventListener('click', () => navigate(section, -1));
+  core.addEventListener('keydown', e => { if (e.key === 'Enter') navigate(section, -1); });
+  const brand = $('#brand');
+  brand.addEventListener('click', () => navigate('profile', -1));
+  brand.addEventListener('keydown', e => { if (e.key === 'Enter') navigate('profile', -1); });
+  $('#availBtn').addEventListener('click', e => { e.preventDefault(); navigateHash('#/profile/contact'); });
+
+  addEventListener('keydown', e => {
+    if (e.target.closest && e.target.closest('input,textarea')) return;
+    if (e.key === 'Escape') navigate(section, -1);
+    else if (e.key === 'ArrowRight') navigate(section, selected < 0 ? 0 : (selected + 1) % N);
+    else if (e.key === 'ArrowLeft') navigate(section, selected < 0 ? N - 1 : (selected - 1 + N) % N);
+  });
+
+  const clock = $('#clock');
+  setInterval(() => clock.textContent = new Date().toTimeString().slice(0, 8), 1000);
+
+  new ResizeObserver(layout).observe(stage);
+  addEventListener('resize', sizeBg);
+  layout(); sizeBg();
+  route();
+  requestAnimationFrame(frame);
 })();
 </script>
 </body>
