@@ -225,6 +225,10 @@
   .shot.missing{display:none}
   .shot::after{content:'';position:absolute;inset:0;pointer-events:none;
     background:repeating-linear-gradient(to bottom,rgba(0,0,0,.18) 0 1px,transparent 1px 3px)}
+  /* diagrams must show whole and crisp: no crop, zoom or scanlines */
+  .shot.diagram img{max-height:520px;object-fit:contain;object-position:center;opacity:1;background:#03080b}
+  .shot.diagram:hover img{transform:none}
+  .shot.diagram::after{display:none}
 
   .term{font-size:12px;line-height:1.8;color:#b9d6dc;background:rgba(0,0,0,.45);border:1px solid var(--faint);
     padding:12px 14px;min-height:120px;margin-bottom:24px;white-space:pre-wrap}
@@ -346,7 +350,7 @@
       actions:[['Get in touch','#/profile/contact',1],['Latest work','#/commerce/rebuilding-the-engine',0],['GitHub',GH,0],['LinkedIn',LI,0]],
       items:[
         I({name:'The Thread', short:'THREAD', blurb:'Find the bottleneck. Ship the fix — across five industries.',
-          desc:'The common line through marketing tech, games, pharma and security: sit close to the people using the software, measure where the time goes, and ship the fix — a deployment pipeline, a network stack, a million-point regression check or a city’s CCTV archive.',
+          desc:'The common line: gather detailed requirements, prototype, gather feedback, build commercial-grade robust systems. I’ve built digital recording systems running city centres, worked with world-leading medical researchers, helped secure networks with millions of active users, and built art pipelines for mass marketing.',
           stats:[['Years in software','20+'],['Peak MAU','1M'],['Pharma partners','13'],['Cameras','500']],
           lines:['2024–26 · marketing tech · Brand ’n Deliver · .NET 10, Azure, AI','2021–24 · online games · Lockwood / Avakin Life · networking & security','2008–21 · pharma · Certara / Simcyp · virtual clinical trials','2006–08 · IP video · CoVi Technologies','earlier · city-scale CCTV · Synectics','always · labs · MCP servers & side projects'],
           tags:['Marketing tech','Games','Pharma','Security','Banking clients','Labs']}),
@@ -440,21 +444,21 @@
           lines:['clip-path editing','perspective warp','logo placement','graphics pipeline optimisation'],
           tags:['TypeScript','C#','Canvas'],
           img:'artwork-editor.jpg', cap:'Artwork editor'}),
-        I({name:'Security Hardening', short:'SECURE', blurb:'Secrets into Key Vault, Defender malware scanning, endpoint analysis.',
-          desc:'Led a secrets remediation that moved configuration into Azure Key Vault, integrated Azure Defender for malware scanning of uploads, and ran Strix automated endpoint analysis with remediation.',
+        I({name:'Security Hardening', short:'SECURE', blurb:'Key Vault secrets, Defender scanning, endpoint review, RBAC, Office 365.',
+          desc:'Led a secrets remediation that moved configuration into Azure Key Vault, integrated Azure Defender for malware scanning of uploads, and ran Strix automated endpoint analysis with remediation. Also carried out a security review of endpoints and applied role-based access control (RBAC), and set up RBAC and cross-domain access for Office 365 to allow mail integration with the CRM.',
           stats:[['Secrets','→ Key Vault'],['Scanning','Defender']],
-          lines:['secrets remediation → azure key vault','managed identities','azure defender malware scanning','strix endpoint analysis + remediation'],
-          tags:['Key Vault','Azure Defender','Managed Identities','AppSec']}),
+          lines:['secrets remediation → azure key vault','managed identities','azure defender malware scanning','strix endpoint analysis + remediation','endpoint security review · rbac applied','office 365 rbac + cross-domain setup → crm mail integration'],
+          tags:['Key Vault','Azure Defender','Managed Identities','RBAC','Office 365','AppSec']}),
         I({name:'Observability', short:'OBSERVE', blurb:'App Insights + OpenTelemetry, then a critical login failure fixed.',
           desc:'Introduced Application Insights and OpenTelemetry where logs were too disorganised to diagnose problems — then used them to fix a critical production login failure for high-volume accounts by removing bulk session data and adding a paged API. Added post-incident analysis and an application map dashboard.',
           stats:[['Incident','Login failure'],['Fix','Paged API']],
           lines:['application insights + opentelemetry','diagnosed high-volume account login failure','removed bulk session data · paged api','post-incident analysis · application map'],
           tags:['App Insights','OpenTelemetry','Diagnostics','SQL']}),
-        I({name:'Supplier Integrations', short:'SUPPLY', blurb:'Two supplier APIs, XML feeds and price auditing into Azure SQL.',
-          desc:'Led the integration of two primary supplier APIs — XML product feeds, webhooks tested in Postman, automated price auditing — with Python and C# ETL pipelines into Azure SQL.',
+        I({name:'Supplier Integrations', short:'SUPPLY', blurb:'Two supplier APIs, XML/JSON feeds and price auditing into Azure SQL.',
+          desc:'Led the integration of two primary supplier APIs — XML/JSON product feeds, webhooks tested in Postman, automated price auditing — with Python and C# ETL pipelines into Azure SQL.',
           stats:[['Suppliers','2'],['Target','Azure SQL']],
-          lines:['xml product feeds','webhooks · postman','automated price auditing','python + c# etl → azure sql'],
-          tags:['ETL','C#','Python','XML','Azure SQL','Postman']}),
+          lines:['xml / json product feeds','webhooks · postman','automated price auditing','python + c# etl → azure sql'],
+          tags:['ETL','C#','Python','XML','JSON','Azure SQL','Postman']}),
         I({name:'One Platform, Two Brands', short:'BRANDS', blurb:'Brand ’n Deliver and Ideasbynet — standards, storefront, tests, mentoring.',
           desc:'A single 470+ file platform serving Brand ’n Deliver and Ideasbynet. Defined API standards, introduced xUnit TDD with mocking, maintained the React storefront (including JWT basket fixes), and mentored a junior developer through reviews.',
           stats:[['Brands','2'],['Files','470+'],['Tests','xUnit TDD']],
@@ -502,21 +506,21 @@
           lines:['legacy bouncycastle stack retired','http/2 rest calls','resilient asset downloads on poor mobile links'],
           tags:['Unity','C#','HTTP/2','TLS','Networking']}),
         I({name:'Telemetry & Bot Hunting', short:'BOTS', blurb:'TLS/TCP telemetry and Wireshark helped ban tens of thousands of bots.',
-          desc:'Added real-time TCP/IP and TLS telemetry and reviewed handshakes and cipher suites with Wireshark to track bad actors using unauthorised clients — helping the security team identify and ban tens of thousands of bots.',
+          desc:'Added real-time TCP/IP and TLS telemetry and reviewed handshakes and cipher suites with Wireshark to track bad actors using unauthorised clients — helping the security team identify and ban tens of thousands of bots. Also used K-Means clustering for behavioural analysis of client API calls.',
           stats:[['Bots banned','10,000s']],
-          lines:['real-time tcp/ip + tls telemetry','wireshark handshake + cipher review','unauthorised client detection','bans handed to security team'],
-          tags:['Wireshark','TLS','Telemetry','Anti-abuse'],
+          lines:['real-time tcp/ip + tls telemetry','wireshark handshake + cipher review','k-means behavioural analysis of client api calls','unauthorised client detection','bans handed to security team'],
+          tags:['Wireshark','TLS','Telemetry','K-Means','Anti-abuse'],
           img:'avakin-dancefloor.jpg', cap:'Avakin Life'}),
         I({name:'Shared Audio Streaming', short:'AUDIO', blurb:'In-game, cross-client shared music streaming.',
           desc:'In-game feature work in Unity: concurrent, cross-client shared audio streaming, so players in the same space hear the same music together.',
           stats:[['Engine','Unity']],
           lines:['concurrent audio streams','cross-client sync','shared in-game music experience'],
           tags:['Unity','C#','Audio','Real-time']}),
-        I({name:'Android Test Farm', short:'ANDROID', blurb:'30 devices revived: pytest + Appium, CPU / thermal / power telemetry.',
-          desc:'Brought an inherited farm of 30 Android devices back into service with new automated tests in Python, pytest and Appium, plus performance telemetry — CPU, thermals and power — charted in a React intranet app. Also instrumented C++ render timing through the Android NDK.',
+        I({name:'Android Test Farm', short:'ANDROID', blurb:'30 devices revived: Python, pytest + Jenkins, with performance telemetry.',
+          desc:'Brought an inherited farm of 30 Android devices back into service, driven by Python, pytest and Jenkins, with new automated Appium tests plus performance telemetry — CPU, thermals and power — charted in a React intranet app. Also instrumented C++ render timing through the Android NDK.',
           stats:[['Devices','30'],['Dashboard','React']],
-          lines:['30-device farm revived','python · pytest · appium','cpu · thermal · power telemetry','react intranet dashboard','c++ render timing · android ndk'],
-          tags:['Python','pytest','Appium','React','Android NDK','C++'],
+          lines:['30-device farm revived','python · pytest · jenkins driven','appium tests','cpu · thermal · power telemetry','react intranet dashboard','c++ render timing · android ndk'],
+          tags:['Python','pytest','Jenkins','Appium','React','Android NDK','C++'],
           img:'avakin-waterfall.jpg', cap:'Avakin Life'}),
         I({name:'Mentoring', short:'MENTOR', blurb:'Line-managed and mentored a junior engineer.',
           desc:'Line-managed and mentored a junior engineer — reviewing their cryptography work to guide technical direction, and helping build communication skills and confidence.',
@@ -572,7 +576,7 @@
           stats:[['Area','Oncology'],['Output','Reports']],
           lines:['adc model outputs','plot generation','wpf input screens','biologics / oncology team'],
           tags:['ADC','Oncology','WPF','Reporting'],
-          img:'pbpk-plots.jpg', cap:'PBPK plots · midazolam example (MDPI, open access)',
+          img:'adc-diagram.svg', cap:'Antibody–drug conjugate · schematic', diagram:true,
           links:[['ADC primer','https://www.drugdiscoverynews.com/what-are-antibody-drug-conjugates-adcs-mechanism-pipeline-and-outlook-16778']]}),
         I({name:'Global Health', short:'GLOBAL', blurb:'Gates Foundation dosing work and the MMV open PBPK repository.',
           desc:'Supported Gates Foundation dosing work and the Medicines for Malaria Venture open PBPK repository — covering malaria, Zika and sleeping sickness.',
@@ -634,7 +638,8 @@
           desc:'Supported Doncaster CID on a 2003 kidnapping case, working through footage from 40 cameras over three days.',
           stats:[['Cameras','40'],['Days','3']],
           lines:['2003 · doncaster cid','40 cameras reviewed','3 days'],
-          tags:['Forensics','Policing']}),
+          tags:['Forensics','Policing'],
+          links:[['BBC News','http://news.bbc.co.uk/1/hi/4062023.stm']]}),
         I({name:'Pre-Sales', short:'BIDS', blurb:'Bids linked to an estimated £20M over two years.',
           desc:'Pre-sales engineering and solution design on bids estimated at around £20M of revenue over two years, with travel to gather requirements and support customers on site.',
           stats:[['Revenue','~£20M'],['Period','2 yrs']],
@@ -654,13 +659,13 @@
       title:'Labs',
       role:'Side projects <span>· MCP servers · AI tooling · just for fun</span>',
       desc:'Things built to learn, to scratch an itch, or just for fun — many of them Model Context Protocol servers and AI tooling built with Claude Code.',
-      stats:[['Projects','12'],['MCP servers','5'],['UK companies indexed','5.7M']],
+      stats:[['Projects','11'],['MCP servers','5'],['UK companies indexed','5.7M']],
       items:[
-        I({name:'MoleculeExplore', short:'MOLECULE', blurb:'Unity streamed over WebRTC with NVENC — 70 ms median at 60 fps.',
-          desc:'A Unity molecule explorer streamed to the browser over WebRTC with NVENC hardware encoding — median 70 ms latency at 1280×720, 60 fps.',
+        I({name:'MoleculeExplore', short:'MOLECULE', blurb:'POC: Unity frames rendered over WebRTC — 70 ms median at 60 fps.',
+          desc:'A proof of concept showing frames from a Unity frame source being rendered over WebRTC. The source is a Unity molecule explorer, streamed to the browser with NVENC hardware encoding — median 70 ms latency at 1280×720, 60 fps.',
           stats:[['Latency','70 ms'],['Frame rate','60 fps'],['Res','1280×720']],
-          lines:['unity scene','nvenc hardware encode','webrtc stream','built with unity mcp + claude code'],
-          tags:['Unity','C#','WebRTC','NVENC','Unity MCP','Claude Code'],
+          lines:['proof of concept','unity frame source','nvenc hardware encode','webrtc → rendered in the browser','built with unity mcp + claude code'],
+          tags:['Unity','C#','WebRTC','NVENC','Unity MCP','Claude Code','Proof of concept'],
           img:'moleculeexplore.jpg', cap:'MoleculeExplore', links:[['GitHub',GH + '/MoleculeExplore']]}),
         I({name:'CVApp', short:'CVAPP', blurb:'RAG-powered, Claude-driven CV tailoring for recruiters.',
           desc:'A retrieval-augmented CV generator that tailors a CV to a recruiter’s brief, built with Python, MCP and Claude.',
@@ -686,12 +691,6 @@
           lines:['mcp server in c#','envdte com automation','goto file / line from chat'],
           tags:['MCP','C#','Visual Studio','COM'],
           img:'vsnavmcp.jpg', cap:'VsNavMcp', links:[['GitHub',GH + '/VsNavMCP']]}),
-        I({name:'TriageBay', short:'TRIAGE', blurb:'Garage booking with a local LLM and guardrails — 70 tests.',
-          desc:'A garage booking assistant on a local LLM via LM Studio, wrapped in guardrails and covered by 70 unit tests.',
-          stats:[['Unit tests','70'],['LLM','Local']],
-          lines:['lm studio local model','guardrail layer','booking workflow','70 unit tests'],
-          tags:['C#','.NET','LM Studio','Local LLM','Guardrails'],
-          img:'tb-screenshot3.png', cap:'TriageBay', links:[['GitHub',GH + '/GarageTriageBay']]}),
         I({name:'SecDash', short:'SECDASH', blurb:'Debian security dashboard with a score out of 100.',
           desc:'A security posture dashboard for Debian hosts, scoring each out of 100 (the example shown scores 41) across TLS, certificates and configuration.',
           stats:[['Example score','41 / 100']],
@@ -961,7 +960,7 @@
       ${quoteHTML(t.quote)}
       ${statsHTML(t.stats)}
       ${t.links ? `<div class="actions">${t.links.map((l, k) => linkBtn(l, k === 0)).join('')}</div>` : ''}
-      ${t.img ? `<figure class="shot"><img src="${IMG + t.img}" alt="${esc(t.cap || t.name)}" loading="lazy"><figcaption><span>${esc(t.cap || t.name)}</span><a href="${IMG + t.img}" target="_blank" rel="noopener">Enlarge ↗</a></figcaption></figure>` : ''}
+      ${t.img ? `<figure class="shot${t.diagram ? ' diagram' : ''}"><img src="${IMG + t.img}" alt="${esc(t.cap || t.name)}" loading="lazy"><figcaption><span>${esc(t.cap || t.name)}</span><a href="${IMG + t.img}" target="_blank" rel="noopener">Enlarge ↗</a></figcaption></figure>` : ''}
       <div class="subh"><span>${slug(t.short)}.log</span><b>stream</b></div>
       <div class="term" id="term"></div>
       ${t.img ? '' : `<div class="subh"><span>Signal</span><b id="sigv">--</b></div><canvas class="sig" id="sig"></canvas>`}

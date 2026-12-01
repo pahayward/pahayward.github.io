@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" role="img" aria-labelledby="t d">
+  <title id="t">Structure of an antibody-drug conjugate</title>
+  <desc id="d">A Y-shaped monoclonal antibody made of two heavy chains and two light chains. The tips of both arms are the antigen-binding sites. Four cytotoxic drug molecules are attached to the heavy chains by linkers.</desc>
+
+  <rect width="880" height="500" fill="#03080b"/>
+
+  <g font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif">
+    <text x="440" y="38" text-anchor="middle" font-size="17" letter-spacing="3" fill="#5ff3ff">ANTIBODY–DRUG CONJUGATE (ADC)</text>
+
+    <!-- disulfide bonds (drawn first so the chains overlap their ends) -->
+    <g stroke="#d6eef2" stroke-width="3">
+      <path d="M432 282H448M432 300H448"/>
+      <path d="M356 193L339 208M524 193L541 208"/>
+    </g>
+
+    <!-- heavy chains -->
+    <g fill="none" stroke="#2fb9cc" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M425 440V270L285 110"/>
+      <path d="M455 440V270L595 110"/>
+    </g>
+
+    <!-- light chains -->
+    <g fill="none" stroke="#8f6fe8" stroke-width="22" stroke-linecap="round">
+      <path d="M349 229L262 130"/>
+      <path d="M531 229L618 130"/>
+    </g>
+
+    <!-- variable regions: the antigen-binding tips -->
+    <g fill="none" stroke-width="22" stroke-linecap="round">
+      <path stroke="#b6f8ff" d="M324 155L285 110M556 155L595 110"/>
+      <path stroke="#d9ccff" d="M301 175L262 130M579 175L618 130"/>
+    </g>
+
+    <!-- linkers -->
+    <g fill="none" stroke="#ffd166" stroke-width="4" stroke-linecap="round">
+      <path d="M414 305q-14-14-28 0t-28 0t-28 0"/>
+      <path d="M414 380q-14-14-28 0t-28 0t-28 0"/>
+      <path d="M466 305q14-14 28 0t28 0t28 0"/>
+      <path d="M466 380q14-14 28 0t28 0t28 0"/>
+    </g>
+
+    <!-- cytotoxic payloads -->
+    <g fill="#ff7a59" stroke="#ffd2c4" stroke-width="2" stroke-linejoin="round">
+      <path d="M330 305l-10 17.3h-20l-10-17.3l10-17.3h20z"/>
+      <path d="M330 380l-10 17.3h-20l-10-17.3l10-17.3h20z"/>
+      <path d="M590 305l-10 17.3h-20l-10-17.3l10-17.3h20z"/>
+      <path d="M590 380l-10 17.3h-20l-10-17.3l10-17.3h20z"/>
+    </g>
+
+    <!-- leader lines -->
+    <g fill="none" stroke="#9db5be" stroke-width="1.2">
+      <path d="M232 98L266 117"/>
+      <path d="M204 446L299 399"/>
+      <path d="M654 170L588 177"/>
+      <path d="M596 258L536 298"/>
+      <path d="M652 438L462 428"/>
+    </g>
+    <g fill="#ffffff">
+      <circle cx="266" cy="117" r="3"/>
+      <circle cx="299" cy="399" r="3"/>
+      <circle cx="588" cy="177" r="3"/>
+      <circle cx="536" cy="298" r="3"/>
+      <circle cx="462" cy="428" r="3"/>
+    </g>
+
+    <!-- labels -->
+    <g font-size="20" font-weight="600" fill="#ffffff">
+      <text x="30" y="92">Antigen-binding site</text>
+      <text x="30" y="450">Cytotoxic payload</text>
+      <text x="850" y="168" text-anchor="end">Light chain</text>
+      <text x="850" y="248" text-anchor="end">Linker</text>
+      <text x="850" y="436" text-anchor="end">Heavy chain</text>
+    </g>
+    <g font-size="15" fill="#9db5be">
+      <text x="30" y="114">binds a tumour-cell antigen</text>
+      <text x="30" y="472">kills the cell once released</text>
+      <text x="850" y="190" text-anchor="end">one on each arm</text>
+      <text x="850" y="270" text-anchor="end">holds the drug until inside the cell</text>
+      <text x="850" y="458" text-anchor="end">stem forms the Fc region</text>
+    </g>
+
+    <text x="440" y="486" text-anchor="middle" font-size="14" fill="#9db5be">Shown with a drug-to-antibody ratio of 4</text>
+  </g>
+</svg>
